@@ -1,7 +1,7 @@
 {
  "type": "FeatureCollection",
  "meta": {
-  "generated_at": "2026-11-28T22:26:12Z",
+  "generated_at": "2026-11-29T03:01:32Z",
   "sst": {
    "source": "MUR 1 km (gap-free analysis)",
    "dataset": "jplMURSST41",
@@ -1645,6 +1645,54 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -80.08,
+     25.14
+    ]
+   },
+   "properties": {
+    "lat": 25.14,
+    "lon": -80.08,
+    "fish_score": 0.434,
+    "front": 0.697,
+    "structure": 0.299,
+    "sst_f": 82.2,
+    "chl": null,
+    "depth_ft": 748,
+    "cur_kt": 1.59,
+    "convergence": 0.064,
+    "weed": 0.188,
+    "tags": [
+     "current edge"
+    ],
+    "near_structure": null,
+    "near_structure_nm": null,
+    "spawn_score": 0.0,
+    "species": "blackfin",
+    "species_label": "Blackfin tuna",
+    "mode": "troll",
+    "spawning": false,
+    "also": [
+     {
+      "species": "mahi",
+      "label": "Mahi (dolphin)",
+      "score": 0.83
+     },
+     {
+      "species": "wahoo",
+      "label": "Wahoo",
+      "score": 0.5
+     }
+    ],
+    "dist_home_nm": 32.7,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -81.36,
      24.6
     ]
@@ -1730,54 +1778,6 @@
      }
     ],
     "dist_home_nm": 13.8,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -80.08,
-     25.14
-    ]
-   },
-   "properties": {
-    "lat": 25.14,
-    "lon": -80.08,
-    "fish_score": 0.429,
-    "front": 0.697,
-    "structure": 0.299,
-    "sst_f": 82.2,
-    "chl": null,
-    "depth_ft": 748,
-    "cur_kt": 1.59,
-    "convergence": 0.064,
-    "weed": 0.096,
-    "tags": [
-     "current edge"
-    ],
-    "near_structure": null,
-    "near_structure_nm": null,
-    "spawn_score": 0.0,
-    "species": "blackfin",
-    "species_label": "Blackfin tuna",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "mahi",
-      "label": "Mahi (dolphin)",
-      "score": 0.83
-     },
-     {
-      "species": "wahoo",
-      "label": "Wahoo",
-      "score": 0.5
-     }
-    ],
-    "dist_home_nm": 32.7,
     "flags": [],
     "protected": false
    }
