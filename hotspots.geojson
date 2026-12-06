@@ -1,7 +1,7 @@
 {
  "type": "FeatureCollection",
  "meta": {
-  "generated_at": "2026-12-05T22:39:16Z",
+  "generated_at": "2026-12-06T03:02:31Z",
   "sst": {
    "source": "MUR 1 km (gap-free analysis)",
    "dataset": "jplMURSST41",
@@ -93,7 +93,7 @@
     "depth_ft": 223,
     "cur_kt": 0.74,
     "convergence": 0.0,
-    "weed": 0.121,
+    "weed": 0.125,
     "tags": [
      "on structure"
     ],
@@ -133,7 +133,7 @@
    "properties": {
     "lat": 24.54,
     "lon": -80.7,
-    "fish_score": 0.583,
+    "fish_score": 0.584,
     "front": 1.0,
     "structure": 0.426,
     "sst_f": 81.3,
@@ -141,7 +141,7 @@
     "depth_ft": 702,
     "cur_kt": 0.81,
     "convergence": 0.088,
-    "weed": 0.569,
+    "weed": 0.59,
     "tags": [
      "current edge",
      "likely weed line"
@@ -239,7 +239,7 @@
     "depth_ft": 223,
     "cur_kt": 0.78,
     "convergence": 0.075,
-    "weed": 0.172,
+    "weed": 0.178,
     "tags": [
      "on structure"
     ],
@@ -287,7 +287,7 @@
     "depth_ft": 322,
     "cur_kt": 0.34,
     "convergence": 0.0,
-    "weed": 0.086,
+    "weed": 0.09,
     "tags": [
      "on structure"
     ],
@@ -327,7 +327,7 @@
    "properties": {
     "lat": 24.72,
     "lon": -80.74,
-    "fish_score": 0.555,
+    "fish_score": 0.556,
     "front": 0.661,
     "structure": 0.457,
     "sst_f": 80.8,
@@ -335,7 +335,7 @@
     "depth_ft": 292,
     "cur_kt": 0.81,
     "convergence": 0.088,
-    "weed": 0.293,
+    "weed": 0.303,
     "tags": [
      "current edge"
     ],
@@ -383,7 +383,7 @@
     "depth_ft": 161,
     "cur_kt": 0.78,
     "convergence": 0.075,
-    "weed": 0.103,
+    "weed": 0.107,
     "tags": [
      "on structure"
     ],
@@ -423,7 +423,7 @@
    "properties": {
     "lat": 24.5,
     "lon": -80.74,
-    "fish_score": 0.547,
+    "fish_score": 0.548,
     "front": 1.0,
     "structure": 0.172,
     "sst_f": 81.0,
@@ -431,7 +431,7 @@
     "depth_ft": 712,
     "cur_kt": 0.81,
     "convergence": 0.088,
-    "weed": 0.569,
+    "weed": 0.59,
     "tags": [
      "current edge",
      "likely weed line"
@@ -472,7 +472,7 @@
    "properties": {
     "lat": 24.5,
     "lon": -80.66,
-    "fish_score": 0.545,
+    "fish_score": 0.546,
     "front": 0.934,
     "structure": 0.33,
     "sst_f": 81.6,
@@ -480,7 +480,7 @@
     "depth_ft": 807,
     "cur_kt": 0.81,
     "convergence": 0.088,
-    "weed": 0.534,
+    "weed": 0.553,
     "tags": [
      "current edge",
      "likely weed line"
@@ -529,7 +529,7 @@
     "depth_ft": 154,
     "cur_kt": 1.29,
     "convergence": 1.0,
-    "weed": 0.052,
+    "weed": 0.054,
     "tags": [
      "convergence/accumulation",
      "on structure"
@@ -570,7 +570,7 @@
    "properties": {
     "lat": 24.74,
     "lon": -80.68,
-    "fish_score": 0.538,
+    "fish_score": 0.539,
     "front": 0.66,
     "structure": 0.409,
     "sst_f": 81.0,
@@ -578,7 +578,7 @@
     "depth_ft": 318,
     "cur_kt": 0.81,
     "convergence": 0.088,
-    "weed": 0.327,
+    "weed": 0.339,
     "tags": [
      "current edge"
     ],
@@ -618,7 +618,7 @@
    "properties": {
     "lat": 24.5,
     "lon": -81.56,
-    "fish_score": 0.537,
+    "fish_score": 0.538,
     "front": 0.892,
     "structure": 0.461,
     "sst_f": 80.8,
@@ -626,7 +626,7 @@
     "depth_ft": 102,
     "cur_kt": 0.93,
     "convergence": 0.032,
-    "weed": 0.172,
+    "weed": 0.178,
     "tags": [],
     "near_structure": "Wilkes Barre-Bow Section (reef)",
     "near_structure_nm": 0.98,
@@ -672,7 +672,7 @@
     "depth_ft": 154,
     "cur_kt": 0.34,
     "convergence": 0.0,
-    "weed": 0.034,
+    "weed": 0.036,
     "tags": [
      "on structure"
     ],
@@ -722,7 +722,7 @@
     "depth_ft": 315,
     "cur_kt": 0.57,
     "convergence": 0.128,
-    "weed": 0.224,
+    "weed": 0.232,
     "tags": [],
     "near_structure": null,
     "near_structure_nm": null,
@@ -760,7 +760,7 @@
    "properties": {
     "lat": 24.84,
     "lon": -80.56,
-    "fish_score": 0.529,
+    "fish_score": 0.53,
     "front": 0.54,
     "structure": 0.251,
     "sst_f": 80.8,
@@ -768,7 +768,7 @@
     "depth_ft": 246,
     "cur_kt": 0.23,
     "convergence": 0.0,
-    "weed": 0.207,
+    "weed": 0.214,
     "tags": [
      "current edge",
      "on structure"
@@ -863,7 +863,7 @@
     "depth_ft": 266,
     "cur_kt": 1.29,
     "convergence": 1.0,
-    "weed": 0.155,
+    "weed": 0.161,
     "tags": [
      "convergence/accumulation",
      "on structure"
@@ -958,7 +958,7 @@
     "depth_ft": 210,
     "cur_kt": 0.57,
     "convergence": 0.128,
-    "weed": 0.103,
+    "weed": 0.107,
     "tags": [],
     "near_structure": null,
     "near_structure_nm": null,
@@ -1050,7 +1050,7 @@
     "depth_ft": 151,
     "cur_kt": 0.78,
     "convergence": 0.0,
-    "weed": 0.052,
+    "weed": 0.054,
     "tags": [],
     "near_structure": null,
     "near_structure_nm": null,
@@ -1275,7 +1275,7 @@
    "properties": {
     "lat": 24.6,
     "lon": -81.3,
-    "fish_score": 0.491,
+    "fish_score": 0.492,
     "front": 0.771,
     "structure": 0.009,
     "sst_f": 80.3,
@@ -1283,7 +1283,7 @@
     "depth_ft": 43,
     "cur_kt": 0.78,
     "convergence": 0.075,
-    "weed": 0.517,
+    "weed": 0.536,
     "tags": [
      "likely weed line",
      "on structure"
@@ -1332,7 +1332,7 @@
     "depth_ft": 663,
     "cur_kt": 1.28,
     "convergence": 0.194,
-    "weed": 0.19,
+    "weed": 0.197,
     "tags": [
      "current edge"
     ],
@@ -1372,7 +1372,7 @@
    "properties": {
     "lat": 24.36,
     "lon": -82.36,
-    "fish_score": 0.487,
+    "fish_score": 0.488,
     "front": 0.93,
     "structure": 0.41,
     "sst_f": 81.0,
@@ -1380,7 +1380,7 @@
     "depth_ft": 276,
     "cur_kt": 0.78,
     "convergence": 0.0,
-    "weed": 0.224,
+    "weed": 0.232,
     "tags": [],
     "near_structure": null,
     "near_structure_nm": null,
@@ -1464,7 +1464,7 @@
    "properties": {
     "lat": 25.54,
     "lon": -80.08,
-    "fish_score": 0.48,
+    "fish_score": 0.481,
     "front": 0.493,
     "structure": 0.836,
     "sst_f": 81.0,
@@ -1472,7 +1472,7 @@
     "depth_ft": 256,
     "cur_kt": 1.4,
     "convergence": 0.089,
-    "weed": 0.224,
+    "weed": 0.232,
     "tags": [
      "on structure"
     ],
@@ -1520,7 +1520,7 @@
     "depth_ft": 177,
     "cur_kt": 0.78,
     "convergence": 0.0,
-    "weed": 0.086,
+    "weed": 0.09,
     "tags": [],
     "near_structure": null,
     "near_structure_nm": null,
@@ -1686,6 +1686,54 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -80.82,
+     24.72
+    ]
+   },
+   "properties": {
+    "lat": 24.72,
+    "lon": -80.82,
+    "fish_score": 0.479,
+    "front": 0.582,
+    "structure": 0.416,
+    "sst_f": 80.5,
+    "chl": null,
+    "depth_ft": 115,
+    "cur_kt": 0.37,
+    "convergence": 0.029,
+    "weed": 0.375,
+    "tags": [
+     "on structure"
+    ],
+    "near_structure": "Long Key Reef #2 (reef)",
+    "near_structure_nm": 0.62,
+    "spawn_score": 0.0,
+    "species": "mutton",
+    "species_label": "Mutton snapper",
+    "mode": "bottom",
+    "spawning": false,
+    "also": [
+     {
+      "species": "yellowtail",
+      "label": "Yellowtail snapper",
+      "score": 1.0
+     },
+     {
+      "species": "graysnapper",
+      "label": "Gray snapper",
+      "score": 1.0
+     }
+    ],
+    "dist_home_nm": 15.9,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -80.04,
      25.02
     ]
@@ -1721,102 +1769,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -80.82,
-     24.72
-    ]
-   },
-   "properties": {
-    "lat": 24.72,
-    "lon": -80.82,
-    "fish_score": 0.478,
-    "front": 0.582,
-    "structure": 0.416,
-    "sst_f": 80.5,
-    "chl": null,
-    "depth_ft": 115,
-    "cur_kt": 0.37,
-    "convergence": 0.029,
-    "weed": 0.362,
-    "tags": [
-     "on structure"
-    ],
-    "near_structure": "Long Key Reef #2 (reef)",
-    "near_structure_nm": 0.62,
-    "spawn_score": 0.0,
-    "species": "mutton",
-    "species_label": "Mutton snapper",
-    "mode": "bottom",
-    "spawning": false,
-    "also": [
-     {
-      "species": "yellowtail",
-      "label": "Yellowtail snapper",
-      "score": 1.0
-     },
-     {
-      "species": "graysnapper",
-      "label": "Gray snapper",
-      "score": 1.0
-     }
-    ],
-    "dist_home_nm": 15.9,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -80.74,
-     24.58
-    ]
-   },
-   "properties": {
-    "lat": 24.58,
-    "lon": -80.74,
-    "fish_score": 0.472,
-    "front": 0.927,
-    "structure": 0.027,
-    "sst_f": 81.0,
-    "chl": null,
-    "depth_ft": 659,
-    "cur_kt": 0.81,
-    "convergence": 0.088,
-    "weed": 0.069,
-    "tags": [
-     "current edge"
-    ],
-    "near_structure": null,
-    "near_structure_nm": null,
-    "spawn_score": 0.0,
-    "species": "wahoo",
-    "species_label": "Wahoo",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "mahi",
-      "label": "Mahi (dolphin)",
-      "score": 0.83
-     },
-     {
-      "species": "blackfin",
-      "label": "Blackfin tuna",
-      "score": 0.83
-     }
-    ],
-    "dist_home_nm": 21.3,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -80.64,
      24.82
     ]
@@ -1824,7 +1776,7 @@
    "properties": {
     "lat": 24.82,
     "lon": -80.64,
-    "fish_score": 0.471,
+    "fish_score": 0.473,
     "front": 0.554,
     "structure": 0.477,
     "sst_f": 80.8,
@@ -1832,7 +1784,7 @@
     "depth_ft": 141,
     "cur_kt": 0.23,
     "convergence": 0.0,
-    "weed": 0.621,
+    "weed": 0.643,
     "tags": [
      "current edge",
      "likely weed line"
@@ -1857,6 +1809,54 @@
      }
     ],
     "dist_home_nm": 6.0,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.74,
+     24.58
+    ]
+   },
+   "properties": {
+    "lat": 24.58,
+    "lon": -80.74,
+    "fish_score": 0.472,
+    "front": 0.927,
+    "structure": 0.027,
+    "sst_f": 81.0,
+    "chl": null,
+    "depth_ft": 659,
+    "cur_kt": 0.81,
+    "convergence": 0.088,
+    "weed": 0.071,
+    "tags": [
+     "current edge"
+    ],
+    "near_structure": null,
+    "near_structure_nm": null,
+    "spawn_score": 0.0,
+    "species": "wahoo",
+    "species_label": "Wahoo",
+    "mode": "troll",
+    "spawning": false,
+    "also": [
+     {
+      "species": "mahi",
+      "label": "Mahi (dolphin)",
+      "score": 0.83
+     },
+     {
+      "species": "blackfin",
+      "label": "Blackfin tuna",
+      "score": 0.83
+     }
+    ],
+    "dist_home_nm": 21.3,
     "flags": [],
     "protected": false
    }
