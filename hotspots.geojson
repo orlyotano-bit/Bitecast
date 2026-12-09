@@ -1,7 +1,7 @@
 {
  "type": "FeatureCollection",
  "meta": {
-  "generated_at": "2026-12-08T21:42:12Z",
+  "generated_at": "2026-12-09T01:44:32Z",
   "sst": {
    "source": "MUR 1 km (gap-free analysis)",
    "dataset": "jplMURSST41",
@@ -45,7 +45,7 @@
     "depth_ft": 161,
     "cur_kt": 0.77,
     "convergence": 0.01,
-    "weed": 0.516,
+    "weed": 0.517,
     "tags": [
      "likely weed line",
      "on structure"
@@ -94,7 +94,7 @@
     "depth_ft": 246,
     "cur_kt": 0.42,
     "convergence": 0.0,
-    "weed": 0.581,
+    "weed": 0.582,
     "tags": [
      "current edge",
      "likely weed line",
@@ -144,7 +144,7 @@
     "depth_ft": 253,
     "cur_kt": 0.77,
     "convergence": 0.01,
-    "weed": 0.612,
+    "weed": 0.613,
     "tags": [
      "likely weed line"
     ],
@@ -192,7 +192,7 @@
     "depth_ft": 292,
     "cur_kt": 0.92,
     "convergence": 0.077,
-    "weed": 0.419,
+    "weed": 0.42,
     "tags": [
      "current edge",
      "likely weed line"
@@ -372,55 +372,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -80.82,
-     24.74
-    ]
-   },
-   "properties": {
-    "lat": 24.74,
-    "lon": -80.82,
-    "fish_score": 0.547,
-    "front": 0.851,
-    "structure": 0.182,
-    "sst_f": 81.4,
-    "chl": null,
-    "depth_ft": 20,
-    "cur_kt": 0.15,
-    "convergence": 0.012,
-    "weed": 0.677,
-    "tags": [
-     "likely weed line",
-     "on structure"
-    ],
-    "near_structure": "Long Key Reef #6 (reef)",
-    "near_structure_nm": 0.41,
-    "spawn_score": 0.0,
-    "species": "graysnapper",
-    "species_label": "Gray snapper",
-    "mode": "bottom",
-    "spawning": false,
-    "also": [
-     {
-      "species": "yellowtail",
-      "label": "Yellowtail snapper",
-      "score": 0.88
-     },
-     {
-      "species": "mutton",
-      "label": "Mutton snapper",
-      "score": 0.75
-     }
-    ],
-    "dist_home_nm": 15.0,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -81.12,
      24.56
     ]
@@ -436,7 +387,7 @@
     "depth_ft": 404,
     "cur_kt": 0.52,
     "convergence": 0.0,
-    "weed": 0.903,
+    "weed": 0.904,
     "tags": [
      "likely weed line"
     ],
@@ -518,6 +469,55 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -80.82,
+     24.76
+    ]
+   },
+   "properties": {
+    "lat": 24.76,
+    "lon": -80.82,
+    "fish_score": 0.529,
+    "front": 0.734,
+    "structure": 0.021,
+    "sst_f": 81.0,
+    "chl": null,
+    "depth_ft": 23,
+    "cur_kt": 1.06,
+    "convergence": 0.0,
+    "weed": 0.0,
+    "tags": [
+     "current edge",
+     "on structure"
+    ],
+    "near_structure": "Long Key Viaduct (reef)",
+    "near_structure_nm": 0.21,
+    "spawn_score": 0.0,
+    "species": "graysnapper",
+    "species_label": "Gray snapper",
+    "mode": "bottom",
+    "spawning": false,
+    "also": [
+     {
+      "species": "yellowtail",
+      "label": "Yellowtail snapper",
+      "score": 0.91
+     },
+     {
+      "species": "mutton",
+      "label": "Mutton snapper",
+      "score": 0.79
+     }
+    ],
+    "dist_home_nm": 14.1,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -81.06,
      24.58
     ]
@@ -533,7 +533,7 @@
     "depth_ft": 348,
     "cur_kt": 0.52,
     "convergence": 0.0,
-    "weed": 0.581,
+    "weed": 0.582,
     "tags": [
      "likely weed line"
     ],
@@ -774,7 +774,7 @@
     "depth_ft": 16,
     "cur_kt": 0.15,
     "convergence": 0.012,
-    "weed": 0.741,
+    "weed": 0.742,
     "tags": [
      "likely weed line"
     ],
@@ -822,7 +822,7 @@
     "depth_ft": 171,
     "cur_kt": 1.67,
     "convergence": 0.065,
-    "weed": 0.645,
+    "weed": 0.646,
     "tags": [
      "likely weed line"
     ],
@@ -965,7 +965,7 @@
     "depth_ft": 115,
     "cur_kt": 0.46,
     "convergence": 0.0,
-    "weed": 0.516,
+    "weed": 0.517,
     "tags": [
      "likely weed line",
      "on structure"
@@ -1014,7 +1014,7 @@
     "depth_ft": 1184,
     "cur_kt": 1.46,
     "convergence": 1.0,
-    "weed": 0.581,
+    "weed": 0.582,
     "tags": [
      "convergence/accumulation",
      "likely weed line"
@@ -1106,7 +1106,7 @@
     "depth_ft": 620,
     "cur_kt": 0.92,
     "convergence": 0.077,
-    "weed": 0.581,
+    "weed": 0.582,
     "tags": [
      "current edge",
      "likely weed line"
@@ -1155,7 +1155,7 @@
     "depth_ft": 266,
     "cur_kt": 1.46,
     "convergence": 1.0,
-    "weed": 0.677,
+    "weed": 0.678,
     "tags": [
      "convergence/accumulation",
      "likely weed line",
@@ -1205,7 +1205,7 @@
     "depth_ft": 118,
     "cur_kt": 0.15,
     "convergence": 0.012,
-    "weed": 0.386,
+    "weed": 0.387,
     "tags": [],
     "near_structure": "Long Key Reef #1 (reef)",
     "near_structure_nm": 2.33,
@@ -1251,7 +1251,7 @@
     "depth_ft": 837,
     "cur_kt": 1.68,
     "convergence": 0.181,
-    "weed": 0.386,
+    "weed": 0.387,
     "tags": [
      "current edge"
     ],
@@ -1385,7 +1385,7 @@
    "properties": {
     "lat": 25.56,
     "lon": -80.08,
-    "fish_score": 0.476,
+    "fish_score": 0.477,
     "front": 0.428,
     "structure": 0.856,
     "sst_f": 80.2,
@@ -1393,7 +1393,7 @@
     "depth_ft": 217,
     "cur_kt": 1.65,
     "convergence": 0.089,
-    "weed": 0.741,
+    "weed": 0.742,
     "tags": [
      "likely weed line",
      "on structure"
@@ -1536,7 +1536,7 @@
     "depth_ft": 62,
     "cur_kt": 0.97,
     "convergence": 0.022,
-    "weed": 0.806,
+    "weed": 0.807,
     "tags": [
      "likely weed line"
     ],
@@ -1722,7 +1722,7 @@
     "depth_ft": 30,
     "cur_kt": 0.77,
     "convergence": 0.01,
-    "weed": 0.838,
+    "weed": 0.839,
     "tags": [
      "likely weed line"
     ],
