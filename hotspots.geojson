@@ -1,7 +1,7 @@
 {
  "type": "FeatureCollection",
  "meta": {
-  "generated_at": "2026-12-31T21:47:57Z",
+  "generated_at": "2027-01-01T02:31:55Z",
   "sst": {
    "source": "unavailable this run",
    "dataset": null,
@@ -30,6 +30,155 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -80.1188,
+     25.3687
+    ]
+   },
+   "properties": {
+    "lat": 25.3687,
+    "lon": -80.1188,
+    "fish_score": 0.762,
+    "front": 1.0,
+    "structure": 0.0,
+    "sst_f": null,
+    "chl": 0.269,
+    "depth_ft": null,
+    "cur_kt": 1.11,
+    "convergence": 1.0,
+    "weed": 0.928,
+    "tags": [
+     "convergence/accumulation",
+     "likely weed line",
+     "on structure"
+    ],
+    "near_structure": "Jet Fighters (reef)",
+    "near_structure_nm": 0.45,
+    "spawn_score": 0.0,
+    "species": "mahi",
+    "species_label": "Mahi (dolphin)",
+    "mode": "troll",
+    "spawning": false,
+    "also": [
+     {
+      "species": "sailfish",
+      "label": "Sailfish",
+      "score": 0.93
+     },
+     {
+      "species": "wahoo",
+      "label": "Wahoo",
+      "score": 0.93
+     }
+    ],
+    "dist_home_nm": 38.7,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.1563,
+     25.2937
+    ]
+   },
+   "properties": {
+    "lat": 25.2937,
+    "lon": -80.1563,
+    "fish_score": 0.753,
+    "front": 0.93,
+    "structure": 0.0,
+    "sst_f": null,
+    "chl": 0.352,
+    "depth_ft": null,
+    "cur_kt": 1.11,
+    "convergence": 1.0,
+    "weed": 0.82,
+    "tags": [
+     "convergence/accumulation",
+     "likely weed line",
+     "on structure"
+    ],
+    "near_structure": "Alva Chapman Reef (reef)",
+    "near_structure_nm": 0.25,
+    "spawn_score": 0.0,
+    "species": "mahi",
+    "species_label": "Mahi (dolphin)",
+    "mode": "troll",
+    "spawning": false,
+    "also": [
+     {
+      "species": "sailfish",
+      "label": "Sailfish",
+      "score": 0.93
+     },
+     {
+      "species": "wahoo",
+      "label": "Wahoo",
+      "score": 0.93
+     }
+    ],
+    "dist_home_nm": 34.2,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.3813,
+     24.9937
+    ]
+   },
+   "properties": {
+    "lat": 24.9937,
+    "lon": -80.3813,
+    "fish_score": 0.738,
+    "front": 0.945,
+    "structure": 0.0,
+    "sst_f": null,
+    "chl": 0.37,
+    "depth_ft": null,
+    "cur_kt": 1.95,
+    "convergence": 0.142,
+    "weed": 0.669,
+    "tags": [
+     "likely weed line",
+     "on structure"
+    ],
+    "near_structure": "Bibb (reef)",
+    "near_structure_nm": 0.13,
+    "spawn_score": 0.0,
+    "species": "wahoo",
+    "species_label": "Wahoo",
+    "mode": "troll",
+    "spawning": false,
+    "also": [
+     {
+      "species": "kingfish",
+      "label": "King mackerel",
+      "score": 1.0
+     },
+     {
+      "species": "grouper",
+      "label": "Black / gag grouper",
+      "score": 1.0
+     }
+    ],
+    "dist_home_nm": 14.2,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -80.8313,
      24.7312
     ]
@@ -37,7 +186,7 @@
    "properties": {
     "lat": 24.7312,
     "lon": -80.8313,
-    "fish_score": 0.719,
+    "fish_score": 0.728,
     "front": 0.914,
     "structure": 0.0,
     "sst_f": null,
@@ -45,7 +194,7 @@
     "depth_ft": null,
     "cur_kt": 1.02,
     "convergence": 0.018,
-    "weed": 0.0,
+    "weed": 0.108,
     "tags": [
      "current edge",
      "on structure"
@@ -79,152 +228,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -80.1188,
-     25.3687
-    ]
-   },
-   "properties": {
-    "lat": 25.3687,
-    "lon": -80.1188,
-    "fish_score": 0.704,
-    "front": 1.0,
-    "structure": 0.0,
-    "sst_f": null,
-    "chl": 0.269,
-    "depth_ft": null,
-    "cur_kt": 1.11,
-    "convergence": 1.0,
-    "weed": 0.19,
-    "tags": [
-     "convergence/accumulation",
-     "on structure"
-    ],
-    "near_structure": "Jet Fighters (reef)",
-    "near_structure_nm": 0.45,
-    "spawn_score": 0.0,
-    "species": "sailfish",
-    "species_label": "Sailfish",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "wahoo",
-      "label": "Wahoo",
-      "score": 1.0
-     },
-     {
-      "species": "kingfish",
-      "label": "King mackerel",
-      "score": 1.0
-     }
-    ],
-    "dist_home_nm": 38.7,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -80.1563,
-     25.2937
-    ]
-   },
-   "properties": {
-    "lat": 25.2937,
-    "lon": -80.1563,
-    "fish_score": 0.701,
-    "front": 0.93,
-    "structure": 0.0,
-    "sst_f": null,
-    "chl": 0.352,
-    "depth_ft": null,
-    "cur_kt": 1.11,
-    "convergence": 1.0,
-    "weed": 0.15,
-    "tags": [
-     "convergence/accumulation",
-     "on structure"
-    ],
-    "near_structure": "Alva Chapman Reef (reef)",
-    "near_structure_nm": 0.25,
-    "spawn_score": 0.0,
-    "species": "sailfish",
-    "species_label": "Sailfish",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "wahoo",
-      "label": "Wahoo",
-      "score": 1.0
-     },
-     {
-      "species": "kingfish",
-      "label": "King mackerel",
-      "score": 1.0
-     }
-    ],
-    "dist_home_nm": 34.2,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -80.3813,
-     24.9937
-    ]
-   },
-   "properties": {
-    "lat": 24.9937,
-    "lon": -80.3813,
-    "fish_score": 0.692,
-    "front": 0.945,
-    "structure": 0.0,
-    "sst_f": null,
-    "chl": 0.37,
-    "depth_ft": null,
-    "cur_kt": 1.95,
-    "convergence": 0.142,
-    "weed": 0.095,
-    "tags": [
-     "on structure"
-    ],
-    "near_structure": "Bibb (reef)",
-    "near_structure_nm": 0.13,
-    "spawn_score": 0.0,
-    "species": "wahoo",
-    "species_label": "Wahoo",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "kingfish",
-      "label": "King mackerel",
-      "score": 1.0
-     },
-     {
-      "species": "grouper",
-      "label": "Black / gag grouper",
-      "score": 1.0
-     }
-    ],
-    "dist_home_nm": 14.2,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -80.5688,
      24.8812
     ]
@@ -232,7 +235,7 @@
    "properties": {
     "lat": 24.8812,
     "lon": -80.5688,
-    "fish_score": 0.637,
+    "fish_score": 0.652,
     "front": 1.0,
     "structure": 0.0,
     "sst_f": null,
@@ -240,7 +243,7 @@
     "depth_ft": null,
     "cur_kt": 0.83,
     "convergence": 0.0,
-    "weed": 0.0,
+    "weed": 0.194,
     "tags": [
      "current edge",
      "on structure"
@@ -265,6 +268,198 @@
      }
     ],
     "dist_home_nm": 4.1,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.3063,
+     25.0687
+    ]
+   },
+   "properties": {
+    "lat": 25.0687,
+    "lon": -80.3063,
+    "fish_score": 0.638,
+    "front": 1.0,
+    "structure": 0.0,
+    "sst_f": null,
+    "chl": 0.316,
+    "depth_ft": null,
+    "cur_kt": 1.85,
+    "convergence": 0.0,
+    "weed": 0.669,
+    "tags": [
+     "likely weed line",
+     "on structure"
+    ],
+    "near_structure": "Spiegel Grove (reef)",
+    "near_structure_nm": 0.28,
+    "spawn_score": 0.0,
+    "species": "wahoo",
+    "species_label": "Wahoo",
+    "mode": "troll",
+    "spawning": false,
+    "also": [
+     {
+      "species": "kingfish",
+      "label": "King mackerel",
+      "score": 1.0
+     },
+     {
+      "species": "grouper",
+      "label": "Black / gag grouper",
+      "score": 1.0
+     }
+    ],
+    "dist_home_nm": 19.8,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.4938,
+     24.9187
+    ]
+   },
+   "properties": {
+    "lat": 24.9187,
+    "lon": -80.4938,
+    "fish_score": 0.621,
+    "front": 1.0,
+    "structure": 0.0,
+    "sst_f": null,
+    "chl": 0.428,
+    "depth_ft": null,
+    "cur_kt": 1.95,
+    "convergence": 0.142,
+    "weed": 0.302,
+    "tags": [],
+    "near_structure": "Davis Reef (reef)",
+    "near_structure_nm": 0.87,
+    "spawn_score": 0.0,
+    "species": "sailfish",
+    "species_label": "Sailfish",
+    "mode": "troll",
+    "spawning": false,
+    "also": [
+     {
+      "species": "wahoo",
+      "label": "Wahoo",
+      "score": 1.0
+     },
+     {
+      "species": "kingfish",
+      "label": "King mackerel",
+      "score": 1.0
+     }
+    ],
+    "dist_home_nm": 7.4,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.1938,
+     25.2562
+    ]
+   },
+   "properties": {
+    "lat": 25.2562,
+    "lon": -80.1938,
+    "fish_score": 0.613,
+    "front": 1.0,
+    "structure": 0.0,
+    "sst_f": null,
+    "chl": 0.543,
+    "depth_ft": null,
+    "cur_kt": 1.11,
+    "convergence": 1.0,
+    "weed": 0.432,
+    "tags": [
+     "convergence/accumulation",
+     "likely weed line"
+    ],
+    "near_structure": null,
+    "near_structure_nm": null,
+    "spawn_score": 0.0,
+    "species": "mahi",
+    "species_label": "Mahi (dolphin)",
+    "mode": "troll",
+    "spawning": false,
+    "also": [
+     {
+      "species": "sailfish",
+      "label": "Sailfish",
+      "score": 0.93
+     },
+     {
+      "species": "wahoo",
+      "label": "Wahoo",
+      "score": 0.65
+     }
+    ],
+    "dist_home_nm": 31.1,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.1188,
+     25.4812
+    ]
+   },
+   "properties": {
+    "lat": 25.4812,
+    "lon": -80.1188,
+    "fish_score": 0.611,
+    "front": 1.0,
+    "structure": 0.0,
+    "sst_f": null,
+    "chl": 0.62,
+    "depth_ft": null,
+    "cur_kt": 1.11,
+    "convergence": 1.0,
+    "weed": 0.367,
+    "tags": [
+     "convergence/accumulation"
+    ],
+    "near_structure": "Turbine Stacks (reef)",
+    "near_structure_nm": 1.47,
+    "spawn_score": 0.0,
+    "species": "sailfish",
+    "species_label": "Sailfish",
+    "mode": "troll",
+    "spawning": false,
+    "also": [
+     {
+      "species": "mahi",
+      "label": "Mahi (dolphin)",
+      "score": 0.83
+     },
+     {
+      "species": "wahoo",
+      "label": "Wahoo",
+      "score": 0.71
+     }
+    ],
+    "dist_home_nm": 43.7,
     "flags": [],
     "protected": false
    }
@@ -323,6 +518,55 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -80.0813,
+     25.5562
+    ]
+   },
+   "properties": {
+    "lat": 25.5562,
+    "lon": -80.0813,
+    "fish_score": 0.604,
+    "front": 0.887,
+    "structure": 0.0,
+    "sst_f": null,
+    "chl": 0.308,
+    "depth_ft": null,
+    "cur_kt": 1.08,
+    "convergence": 0.263,
+    "weed": 0.713,
+    "tags": [
+     "likely weed line",
+     "on structure"
+    ],
+    "near_structure": "Railroad Barge (reef)",
+    "near_structure_nm": 0.42,
+    "spawn_score": 0.0,
+    "species": "wahoo",
+    "species_label": "Wahoo",
+    "mode": "troll",
+    "spawning": false,
+    "also": [
+     {
+      "species": "kingfish",
+      "label": "King mackerel",
+      "score": 1.0
+     },
+     {
+      "species": "grouper",
+      "label": "Black / gag grouper",
+      "score": 1.0
+     }
+    ],
+    "dist_home_nm": 48.5,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -80.9063,
      24.6937
     ]
@@ -371,187 +615,45 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -80.4938,
-     24.9187
+     -80.2313,
+     25.1812
     ]
    },
    "properties": {
-    "lat": 24.9187,
-    "lon": -80.4938,
-    "fish_score": 0.597,
+    "lat": 25.1812,
+    "lon": -80.2313,
+    "fish_score": 0.59,
     "front": 1.0,
     "structure": 0.0,
     "sst_f": null,
-    "chl": 0.428,
+    "chl": 0.51,
     "depth_ft": null,
-    "cur_kt": 1.95,
-    "convergence": 0.142,
-    "weed": 0.0,
-    "tags": [],
-    "near_structure": "Davis Reef (reef)",
-    "near_structure_nm": 0.87,
-    "spawn_score": 0.0,
-    "species": "sailfish",
-    "species_label": "Sailfish",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "wahoo",
-      "label": "Wahoo",
-      "score": 1.0
-     },
-     {
-      "species": "kingfish",
-      "label": "King mackerel",
-      "score": 1.0
-     }
-    ],
-    "dist_home_nm": 7.4,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -80.3063,
-     25.0687
-    ]
-   },
-   "properties": {
-    "lat": 25.0687,
-    "lon": -80.3063,
-    "fish_score": 0.592,
-    "front": 1.0,
-    "structure": 0.0,
-    "sst_f": null,
-    "chl": 0.316,
-    "depth_ft": null,
-    "cur_kt": 1.85,
-    "convergence": 0.0,
-    "weed": 0.095,
+    "cur_kt": 1.79,
+    "convergence": 0.04,
+    "weed": 0.799,
     "tags": [
-     "on structure"
-    ],
-    "near_structure": "Spiegel Grove (reef)",
-    "near_structure_nm": 0.28,
-    "spawn_score": 0.0,
-    "species": "wahoo",
-    "species_label": "Wahoo",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "kingfish",
-      "label": "King mackerel",
-      "score": 1.0
-     },
-     {
-      "species": "grouper",
-      "label": "Black / gag grouper",
-      "score": 1.0
-     }
-    ],
-    "dist_home_nm": 19.8,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -80.1188,
-     25.4812
-    ]
-   },
-   "properties": {
-    "lat": 25.4812,
-    "lon": -80.1188,
-    "fish_score": 0.582,
-    "front": 1.0,
-    "structure": 0.0,
-    "sst_f": null,
-    "chl": 0.62,
-    "depth_ft": null,
-    "cur_kt": 1.11,
-    "convergence": 1.0,
-    "weed": 0.0,
-    "tags": [
-     "convergence/accumulation"
-    ],
-    "near_structure": "Turbine Stacks (reef)",
-    "near_structure_nm": 1.47,
-    "spawn_score": 0.0,
-    "species": "sailfish",
-    "species_label": "Sailfish",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "mahi",
-      "label": "Mahi (dolphin)",
-      "score": 0.83
-     },
-     {
-      "species": "wahoo",
-      "label": "Wahoo",
-      "score": 0.71
-     }
-    ],
-    "dist_home_nm": 43.7,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -80.1938,
-     25.2562
-    ]
-   },
-   "properties": {
-    "lat": 25.2562,
-    "lon": -80.1938,
-    "fish_score": 0.58,
-    "front": 1.0,
-    "structure": 0.0,
-    "sst_f": null,
-    "chl": 0.543,
-    "depth_ft": null,
-    "cur_kt": 1.11,
-    "convergence": 1.0,
-    "weed": 0.008,
-    "tags": [
-     "convergence/accumulation"
+     "likely weed line"
     ],
     "near_structure": null,
     "near_structure_nm": null,
     "spawn_score": 0.0,
-    "species": "sailfish",
-    "species_label": "Sailfish",
+    "species": "mahi",
+    "species_label": "Mahi (dolphin)",
     "mode": "troll",
     "spawning": false,
     "also": [
      {
-      "species": "mahi",
-      "label": "Mahi (dolphin)",
-      "score": 0.83
+      "species": "sailfish",
+      "label": "Sailfish",
+      "score": 0.85
      },
      {
       "species": "wahoo",
       "label": "Wahoo",
-      "score": 0.71
+      "score": 0.85
      }
     ],
-    "dist_home_nm": 31.1,
+    "dist_home_nm": 26.8,
     "flags": [],
     "protected": false
    }
@@ -706,6 +808,101 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -80.4563,
+     24.9562
+    ]
+   },
+   "properties": {
+    "lat": 24.9562,
+    "lon": -80.4563,
+    "fish_score": 0.568,
+    "front": 1.0,
+    "structure": 0.0,
+    "sst_f": null,
+    "chl": 0.902,
+    "depth_ft": null,
+    "cur_kt": 1.95,
+    "convergence": 0.142,
+    "weed": 0.151,
+    "tags": [],
+    "near_structure": null,
+    "near_structure_nm": null,
+    "spawn_score": 0.0,
+    "species": "sailfish",
+    "species_label": "Sailfish",
+    "mode": "troll",
+    "spawning": false,
+    "also": [
+     {
+      "species": "wahoo",
+      "label": "Wahoo",
+      "score": 1.0
+     },
+     {
+      "species": "kingfish",
+      "label": "King mackerel",
+      "score": 1.0
+     }
+    ],
+    "dist_home_nm": 9.7,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.6063,
+     24.8438
+    ]
+   },
+   "properties": {
+    "lat": 24.8438,
+    "lon": -80.6063,
+    "fish_score": 0.563,
+    "front": 0.898,
+    "structure": 0.0,
+    "sst_f": null,
+    "chl": 0.497,
+    "depth_ft": null,
+    "cur_kt": 0.83,
+    "convergence": 0.0,
+    "weed": 0.475,
+    "tags": [
+     "current edge",
+     "likely weed line"
+    ],
+    "near_structure": "Alexander Barge (reef)",
+    "near_structure_nm": 2.33,
+    "spawn_score": 0.0,
+    "species": "mahi",
+    "species_label": "Mahi (dolphin)",
+    "mode": "troll",
+    "spawning": false,
+    "also": [
+     {
+      "species": "sailfish",
+      "label": "Sailfish",
+      "score": 0.93
+     },
+     {
+      "species": "wahoo",
+      "label": "Wahoo",
+      "score": 0.93
+     }
+    ],
+    "dist_home_nm": 4.8,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -80.9813,
      24.6562
     ]
@@ -754,71 +951,25 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -80.0813,
-     25.5562
+     -80.6813,
+     24.8062
     ]
    },
    "properties": {
-    "lat": 25.5562,
-    "lon": -80.0813,
-    "fish_score": 0.556,
-    "front": 0.887,
+    "lat": 24.8062,
+    "lon": -80.6813,
+    "fish_score": 0.548,
+    "front": 0.92,
     "structure": 0.0,
     "sst_f": null,
-    "chl": 0.308,
+    "chl": 0.462,
     "depth_ft": null,
-    "cur_kt": 1.08,
-    "convergence": 0.263,
-    "weed": 0.111,
+    "cur_kt": 0.83,
+    "convergence": 0.0,
+    "weed": 0.172,
     "tags": [
-     "on structure"
+     "current edge"
     ],
-    "near_structure": "Railroad Barge (reef)",
-    "near_structure_nm": 0.42,
-    "spawn_score": 0.0,
-    "species": "wahoo",
-    "species_label": "Wahoo",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "kingfish",
-      "label": "King mackerel",
-      "score": 1.0
-     },
-     {
-      "species": "grouper",
-      "label": "Black / gag grouper",
-      "score": 1.0
-     }
-    ],
-    "dist_home_nm": 48.5,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -80.4563,
-     24.9562
-    ]
-   },
-   "properties": {
-    "lat": 24.9562,
-    "lon": -80.4563,
-    "fish_score": 0.556,
-    "front": 1.0,
-    "structure": 0.0,
-    "sst_f": null,
-    "chl": 0.902,
-    "depth_ft": null,
-    "cur_kt": 1.95,
-    "convergence": 0.142,
-    "weed": 0.0,
-    "tags": [],
     "near_structure": null,
     "near_structure_nm": null,
     "spawn_score": 0.0,
@@ -838,7 +989,7 @@
       "score": 1.0
      }
     ],
-    "dist_home_nm": 9.7,
+    "dist_home_nm": 7.4,
     "flags": [],
     "protected": false
    }
@@ -896,25 +1047,27 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -80.2313,
-     25.1812
+     -80.1563,
+     25.4062
     ]
    },
    "properties": {
-    "lat": 25.1812,
-    "lon": -80.2313,
-    "fish_score": 0.538,
-    "front": 1.0,
+    "lat": 25.4062,
+    "lon": -80.1563,
+    "fish_score": 0.539,
+    "front": 0.883,
     "structure": 0.0,
     "sst_f": null,
-    "chl": 0.51,
+    "chl": 1.565,
     "depth_ft": null,
-    "cur_kt": 1.79,
-    "convergence": 0.04,
-    "weed": 0.142,
-    "tags": [],
-    "near_structure": null,
-    "near_structure_nm": null,
+    "cur_kt": 1.11,
+    "convergence": 1.0,
+    "weed": 0.151,
+    "tags": [
+     "convergence/accumulation"
+    ],
+    "near_structure": "Belcher Barge (reef)",
+    "near_structure_nm": 2.05,
     "spawn_score": 0.0,
     "species": "sailfish",
     "species_label": "Sailfish",
@@ -922,17 +1075,17 @@
     "spawning": false,
     "also": [
      {
-      "species": "wahoo",
-      "label": "Wahoo",
-      "score": 1.0
+      "species": "mahi",
+      "label": "Mahi (dolphin)",
+      "score": 0.83
      },
      {
-      "species": "kingfish",
-      "label": "King mackerel",
-      "score": 1.0
+      "species": "wahoo",
+      "label": "Wahoo",
+      "score": 0.71
      }
     ],
-    "dist_home_nm": 26.8,
+    "dist_home_nm": 38.9,
     "flags": [],
     "protected": false
    }
@@ -991,141 +1144,46 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -80.6438,
-     24.8438
+     -80.7188,
+     24.7687
     ]
    },
    "properties": {
-    "lat": 24.8438,
-    "lon": -80.6438,
-    "fish_score": 0.536,
-    "front": 0.923,
+    "lat": 24.7687,
+    "lon": -80.7188,
+    "fish_score": 0.533,
+    "front": 0.831,
     "structure": 0.0,
     "sst_f": null,
-    "chl": 0.857,
+    "chl": 0.465,
     "depth_ft": null,
     "cur_kt": 0.83,
     "convergence": 0.0,
-    "weed": 0.0,
+    "weed": 0.475,
     "tags": [
-     "current edge"
+     "current edge",
+     "likely weed line"
     ],
     "near_structure": null,
     "near_structure_nm": null,
     "spawn_score": 0.0,
-    "species": "sailfish",
-    "species_label": "Sailfish",
+    "species": "mahi",
+    "species_label": "Mahi (dolphin)",
     "mode": "troll",
     "spawning": false,
     "also": [
      {
-      "species": "wahoo",
-      "label": "Wahoo",
-      "score": 1.0
-     },
-     {
-      "species": "kingfish",
-      "label": "King mackerel",
-      "score": 1.0
-     }
-    ],
-    "dist_home_nm": 4.6,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -80.6813,
-     24.8062
-    ]
-   },
-   "properties": {
-    "lat": 24.8062,
-    "lon": -80.6813,
-    "fish_score": 0.535,
-    "front": 0.92,
-    "structure": 0.0,
-    "sst_f": null,
-    "chl": 0.462,
-    "depth_ft": null,
-    "cur_kt": 0.83,
-    "convergence": 0.0,
-    "weed": 0.0,
-    "tags": [
-     "current edge"
-    ],
-    "near_structure": null,
-    "near_structure_nm": null,
-    "spawn_score": 0.0,
-    "species": "sailfish",
-    "species_label": "Sailfish",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "wahoo",
-      "label": "Wahoo",
-      "score": 1.0
-     },
-     {
-      "species": "kingfish",
-      "label": "King mackerel",
-      "score": 1.0
-     }
-    ],
-    "dist_home_nm": 7.4,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -80.1563,
-     25.4062
-    ]
-   },
-   "properties": {
-    "lat": 25.4062,
-    "lon": -80.1563,
-    "fish_score": 0.527,
-    "front": 0.883,
-    "structure": 0.0,
-    "sst_f": null,
-    "chl": 1.565,
-    "depth_ft": null,
-    "cur_kt": 1.11,
-    "convergence": 1.0,
-    "weed": 0.0,
-    "tags": [
-     "convergence/accumulation"
-    ],
-    "near_structure": "Belcher Barge (reef)",
-    "near_structure_nm": 2.05,
-    "spawn_score": 0.0,
-    "species": "sailfish",
-    "species_label": "Sailfish",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "mahi",
-      "label": "Mahi (dolphin)",
-      "score": 0.83
+      "species": "sailfish",
+      "label": "Sailfish",
+      "score": 0.93
      },
      {
       "species": "wahoo",
       "label": "Wahoo",
-      "score": 0.71
+      "score": 0.93
      }
     ],
-    "dist_home_nm": 38.9,
+    "dist_home_nm": 10.3,
     "flags": [],
     "protected": false
    }
@@ -1183,6 +1241,55 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -80.0813,
+     25.4437
+    ]
+   },
+   "properties": {
+    "lat": 25.4437,
+    "lon": -80.0813,
+    "fish_score": 0.519,
+    "front": 0.729,
+    "structure": 0.0,
+    "sst_f": null,
+    "chl": 0.281,
+    "depth_ft": null,
+    "cur_kt": 1.11,
+    "convergence": 1.0,
+    "weed": 0.777,
+    "tags": [
+     "convergence/accumulation",
+     "likely weed line"
+    ],
+    "near_structure": "Turbine Stacks (reef)",
+    "near_structure_nm": 2.52,
+    "spawn_score": 0.0,
+    "species": "mahi",
+    "species_label": "Mahi (dolphin)",
+    "mode": "troll",
+    "spawning": false,
+    "also": [
+     {
+      "species": "sailfish",
+      "label": "Sailfish",
+      "score": 0.93
+     },
+     {
+      "species": "wahoo",
+      "label": "Wahoo",
+      "score": 0.65
+     }
+    ],
+    "dist_home_nm": 43.3,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -81.1688,
      24.6187
     ]
@@ -1231,54 +1338,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -80.7188,
-     24.7687
-    ]
-   },
-   "properties": {
-    "lat": 24.7687,
-    "lon": -80.7188,
-    "fish_score": 0.497,
-    "front": 0.831,
-    "structure": 0.0,
-    "sst_f": null,
-    "chl": 0.465,
-    "depth_ft": null,
-    "cur_kt": 0.83,
-    "convergence": 0.0,
-    "weed": 0.024,
-    "tags": [
-     "current edge"
-    ],
-    "near_structure": null,
-    "near_structure_nm": null,
-    "spawn_score": 0.0,
-    "species": "sailfish",
-    "species_label": "Sailfish",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "wahoo",
-      "label": "Wahoo",
-      "score": 1.0
-     },
-     {
-      "species": "kingfish",
-      "label": "King mackerel",
-      "score": 1.0
-     }
-    ],
-    "dist_home_nm": 10.3,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -81.3188,
      24.5437
     ]
@@ -1286,7 +1345,7 @@
    "properties": {
     "lat": 24.5437,
     "lon": -81.3188,
-    "fish_score": 0.497,
+    "fish_score": 0.512,
     "front": 0.535,
     "structure": 0.0,
     "sst_f": null,
@@ -1294,7 +1353,7 @@
     "depth_ft": null,
     "cur_kt": 0.7,
     "convergence": 0.0,
-    "weed": 0.0,
+    "weed": 0.194,
     "tags": [
      "current edge",
      "on structure"
@@ -1319,6 +1378,54 @@
      }
     ],
     "dist_home_nm": 43.8,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.2688,
+     25.1438
+    ]
+   },
+   "properties": {
+    "lat": 25.1438,
+    "lon": -80.2688,
+    "fish_score": 0.505,
+    "front": 1.0,
+    "structure": 0.0,
+    "sst_f": null,
+    "chl": 0.616,
+    "depth_ft": null,
+    "cur_kt": 1.85,
+    "convergence": 0.0,
+    "weed": 0.734,
+    "tags": [
+     "likely weed line"
+    ],
+    "near_structure": null,
+    "near_structure_nm": null,
+    "spawn_score": 0.0,
+    "species": "mahi",
+    "species_label": "Mahi (dolphin)",
+    "mode": "troll",
+    "spawning": false,
+    "also": [
+     {
+      "species": "sailfish",
+      "label": "Sailfish",
+      "score": 0.85
+     },
+     {
+      "species": "wahoo",
+      "label": "Wahoo",
+      "score": 0.85
+     }
+    ],
+    "dist_home_nm": 23.8,
     "flags": [],
     "protected": false
    }
@@ -1367,6 +1474,54 @@
      }
     ],
     "dist_home_nm": 55.7,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.3438,
+     25.0312
+    ]
+   },
+   "properties": {
+    "lat": 25.0312,
+    "lon": -80.3438,
+    "fish_score": 0.485,
+    "front": 1.0,
+    "structure": 0.0,
+    "sst_f": null,
+    "chl": 0.485,
+    "depth_ft": null,
+    "cur_kt": 1.85,
+    "convergence": 0.0,
+    "weed": 0.475,
+    "tags": [
+     "likely weed line"
+    ],
+    "near_structure": "Spiegel Grove (reef)",
+    "near_structure_nm": 2.78,
+    "spawn_score": 0.0,
+    "species": "mahi",
+    "species_label": "Mahi (dolphin)",
+    "mode": "troll",
+    "spawning": false,
+    "also": [
+     {
+      "species": "sailfish",
+      "label": "Sailfish",
+      "score": 0.85
+     },
+     {
+      "species": "wahoo",
+      "label": "Wahoo",
+      "score": 0.85
+     }
+    ],
+    "dist_home_nm": 17.0,
     "flags": [],
     "protected": false
    }
@@ -1565,54 +1720,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -80.0813,
-     25.4437
-    ]
-   },
-   "properties": {
-    "lat": 25.4437,
-    "lon": -80.0813,
-    "fish_score": 0.468,
-    "front": 0.729,
-    "structure": 0.0,
-    "sst_f": null,
-    "chl": 0.281,
-    "depth_ft": null,
-    "cur_kt": 1.11,
-    "convergence": 1.0,
-    "weed": 0.134,
-    "tags": [
-     "convergence/accumulation"
-    ],
-    "near_structure": "Turbine Stacks (reef)",
-    "near_structure_nm": 2.52,
-    "spawn_score": 0.0,
-    "species": "sailfish",
-    "species_label": "Sailfish",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "mahi",
-      "label": "Mahi (dolphin)",
-      "score": 0.83
-     },
-     {
-      "species": "wahoo",
-      "label": "Wahoo",
-      "score": 0.71
-     }
-    ],
-    "dist_home_nm": 43.3,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -81.0188,
      24.6937
     ]
@@ -1709,23 +1816,74 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -80.2688,
-     25.1438
+     -80.7563,
+     24.7312
     ]
    },
    "properties": {
-    "lat": 25.1438,
-    "lon": -80.2688,
-    "fish_score": 0.457,
-    "front": 1.0,
+    "lat": 24.7312,
+    "lon": -80.7563,
+    "fish_score": 0.456,
+    "front": 0.605,
     "structure": 0.0,
     "sst_f": null,
-    "chl": 0.616,
+    "chl": 0.329,
     "depth_ft": null,
-    "cur_kt": 1.85,
+    "cur_kt": 1.02,
+    "convergence": 0.018,
+    "weed": 0.41,
+    "tags": [
+     "current edge",
+     "likely weed line"
+    ],
+    "near_structure": null,
+    "near_structure_nm": null,
+    "spawn_score": 0.0,
+    "species": "mahi",
+    "species_label": "Mahi (dolphin)",
+    "mode": "troll",
+    "spawning": false,
+    "also": [
+     {
+      "species": "sailfish",
+      "label": "Sailfish",
+      "score": 0.93
+     },
+     {
+      "species": "wahoo",
+      "label": "Wahoo",
+      "score": 0.93
+     }
+    ],
+    "dist_home_nm": 13.3,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.0938,
+     24.6187
+    ]
+   },
+   "properties": {
+    "lat": 24.6187,
+    "lon": -81.0938,
+    "fish_score": 0.454,
+    "front": 0.753,
+    "structure": 0.0,
+    "sst_f": null,
+    "chl": 0.519,
+    "depth_ft": null,
+    "cur_kt": 0.99,
     "convergence": 0.0,
-    "weed": 0.118,
-    "tags": [],
+    "weed": 0.151,
+    "tags": [
+     "current edge"
+    ],
     "near_structure": null,
     "near_structure_nm": null,
     "spawn_score": 0.0,
@@ -1745,7 +1903,7 @@
       "score": 1.0
      }
     ],
-    "dist_home_nm": 23.8,
+    "dist_home_nm": 31.1,
     "flags": [],
     "protected": false
    }
@@ -1755,69 +1913,25 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -80.3438,
-     25.0312
+     -81.3938,
+     24.5437
     ]
    },
    "properties": {
-    "lat": 25.0312,
-    "lon": -80.3438,
+    "lat": 24.5437,
+    "lon": -81.3938,
     "fish_score": 0.449,
-    "front": 1.0,
+    "front": 0.695,
     "structure": 0.0,
     "sst_f": null,
-    "chl": 0.485,
+    "chl": 0.598,
     "depth_ft": null,
-    "cur_kt": 1.85,
+    "cur_kt": 0.7,
     "convergence": 0.0,
-    "weed": 0.024,
-    "tags": [],
-    "near_structure": "Spiegel Grove (reef)",
-    "near_structure_nm": 2.78,
-    "spawn_score": 0.0,
-    "species": "sailfish",
-    "species_label": "Sailfish",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "wahoo",
-      "label": "Wahoo",
-      "score": 1.0
-     },
-     {
-      "species": "kingfish",
-      "label": "King mackerel",
-      "score": 1.0
-     }
+    "weed": 0.216,
+    "tags": [
+     "current edge"
     ],
-    "dist_home_nm": 17.0,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -80.5688,
-     25.1812
-    ]
-   },
-   "properties": {
-    "lat": 25.1812,
-    "lon": -80.5688,
-    "fish_score": 0.448,
-    "front": 1.0,
-    "structure": 0.0,
-    "sst_f": null,
-    "chl": 5.057,
-    "depth_ft": null,
-    "cur_kt": 1.86,
-    "convergence": 0.004,
-    "weed": 0.0,
-    "tags": [],
     "near_structure": null,
     "near_structure_nm": null,
     "spawn_score": 0.0,
@@ -1837,99 +1951,7 @@
       "score": 1.0
      }
     ],
-    "dist_home_nm": 16.0,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -80.3438,
-     25.1812
-    ]
-   },
-   "properties": {
-    "lat": 25.1812,
-    "lon": -80.3438,
-    "fish_score": 0.447,
-    "front": 1.0,
-    "structure": 0.0,
-    "sst_f": null,
-    "chl": 2.575,
-    "depth_ft": null,
-    "cur_kt": 1.85,
-    "convergence": 0.0,
-    "weed": 0.0,
-    "tags": [],
-    "near_structure": null,
-    "near_structure_nm": null,
-    "spawn_score": 0.0,
-    "species": "sailfish",
-    "species_label": "Sailfish",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "wahoo",
-      "label": "Wahoo",
-      "score": 1.0
-     },
-     {
-      "species": "kingfish",
-      "label": "King mackerel",
-      "score": 1.0
-     }
-    ],
-    "dist_home_nm": 22.1,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -81.2438,
-     25.5562
-    ]
-   },
-   "properties": {
-    "lat": 25.5562,
-    "lon": -81.2438,
-    "fish_score": 0.447,
-    "front": 1.0,
-    "structure": 0.0,
-    "sst_f": null,
-    "chl": 5.595,
-    "depth_ft": null,
-    "cur_kt": null,
-    "convergence": 0.0,
-    "weed": 0.0,
-    "tags": [],
-    "near_structure": null,
-    "near_structure_nm": null,
-    "spawn_score": 0.0,
-    "species": "sailfish",
-    "species_label": "Sailfish",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "wahoo",
-      "label": "Wahoo",
-      "score": 1.0
-     },
-     {
-      "species": "kingfish",
-      "label": "King mackerel",
-      "score": 1.0
-     }
-    ],
-    "dist_home_nm": 50.7,
+    "dist_home_nm": 47.4,
     "flags": [],
     "protected": false
    }
