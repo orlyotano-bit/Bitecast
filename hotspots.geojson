@@ -1,16 +1,16 @@
 {
  "type": "FeatureCollection",
  "meta": {
-  "generated_at": "2027-01-02T02:36:23Z",
+  "generated_at": "2027-01-02T16:45:37Z",
   "sst": {
    "source": "MUR 1 km (gap-free analysis)",
    "dataset": "jplMURSST41",
-   "image_date": "2026-12-31"
+   "image_date": "2027-01-01"
   },
   "chl": {
    "source": "VIIRS NOAA-20 4 km, 7-day composite (mirror)",
    "dataset": "nesdisVHNnoaa20chlaDaily",
-   "image_date": "2026-12-30",
+   "image_date": "2026-12-31",
    "composite_days": 7
   },
   "degraded": null,
@@ -20,7 +20,6 @@
    "front",
    "bathymetry",
    "reefs_wrecks",
-   "currents",
    "sargassum"
   ],
   "target_species": "mutton"
@@ -31,49 +30,49 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -80.12,
-     25.38
+     -81.74,
+     24.46
     ]
    },
    "properties": {
-    "lat": 25.38,
-    "lon": -80.12,
-    "fish_score": 0.637,
-    "front": 0.551,
-    "structure": 0.674,
-    "sst_f": 79.1,
-    "chl": 0.35,
-    "depth_ft": 266,
-    "cur_kt": 1.14,
-    "convergence": 1.0,
-    "weed": 0.882,
+    "lat": 24.46,
+    "lon": -81.74,
+    "fish_score": 0.685,
+    "front": 0.707,
+    "structure": 0.461,
+    "sst_f": 78.6,
+    "chl": 0.533,
+    "depth_ft": 154,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 0.06,
     "tags": [
-     "convergence/accumulation",
-     "likely weed line",
      "on structure"
     ],
-    "near_structure": "Scott Mason-Chaite (reef)",
-    "near_structure_nm": 0.3,
+    "near_structure": "Hoyt Vandenberg (reef)",
+    "near_structure_nm": 0.19,
     "spawn_score": 0.0,
-    "species": "mahi",
-    "species_label": "Mahi (dolphin)",
+    "species": "wahoo",
+    "species_label": "Wahoo",
     "mode": "troll",
     "spawning": false,
     "also": [
      {
-      "species": "sailfish",
-      "label": "Sailfish",
-      "score": 0.93
+      "species": "grouper",
+      "label": "Black / gag grouper",
+      "score": 1.0
      },
      {
-      "species": "wahoo",
-      "label": "Wahoo",
-      "score": 0.93
+      "species": "mutton",
+      "label": "Mutton snapper",
+      "score": 0.83
      }
     ],
-    "dist_home_nm": 39.1,
-    "flags": [],
-    "protected": false
+    "dist_home_nm": 66.6,
+    "flags": [
+     "PROTECTED: No-take reserve: Western Sambo Ecological Reserve \u2014 do not fish"
+    ],
+    "protected": true
    }
   },
   {
@@ -88,824 +87,38 @@
    "properties": {
     "lat": 24.66,
     "lon": -80.96,
-    "fish_score": 0.631,
-    "front": 0.749,
+    "fish_score": 0.685,
+    "front": 0.761,
     "structure": 0.422,
-    "sst_f": 78.4,
-    "chl": 0.641,
+    "sst_f": 79.0,
+    "chl": 0.675,
     "depth_ft": 125,
-    "cur_kt": 1.06,
-    "convergence": 0.028,
+    "cur_kt": null,
+    "convergence": null,
     "weed": 0.0,
     "tags": [
-     "current edge",
      "on structure"
     ],
     "near_structure": "Thunderbolt (reef)",
     "near_structure_nm": 0.3,
     "spawn_score": 0.0,
-    "species": "sailfish",
-    "species_label": "Sailfish",
-    "mode": "troll",
+    "species": "grouper",
+    "species_label": "Black / gag grouper",
+    "mode": "bottom",
     "spawning": false,
     "also": [
-     {
-      "species": "grouper",
-      "label": "Black / gag grouper",
-      "score": 1.0
-     },
-     {
-      "species": "wahoo",
-      "label": "Wahoo",
-      "score": 0.89
-     }
-    ],
-    "dist_home_nm": 23.8,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -81.46,
-     24.52
-    ]
-   },
-   "properties": {
-    "lat": 24.52,
-    "lon": -81.46,
-    "fish_score": 0.61,
-    "front": 0.832,
-    "structure": 0.48,
-    "sst_f": 77.9,
-    "chl": 0.551,
-    "depth_ft": 161,
-    "cur_kt": 0.75,
-    "convergence": 0.001,
-    "weed": 0.119,
-    "tags": [
-     "current edge",
-     "on structure"
-    ],
-    "near_structure": "Adolphus Busch Sr (reef)",
-    "near_structure_nm": 0.65,
-    "spawn_score": 0.0,
-    "species": "wahoo",
-    "species_label": "Wahoo",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "kingfish",
-      "label": "King mackerel",
-      "score": 0.99
-     },
-     {
-      "species": "sailfish",
-      "label": "Sailfish",
-      "score": 0.77
-     }
-    ],
-    "dist_home_nm": 51.2,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -81.32,
-     24.54
-    ]
-   },
-   "properties": {
-    "lat": 24.54,
-    "lon": -81.32,
-    "fish_score": 0.601,
-    "front": 0.65,
-    "structure": 0.441,
-    "sst_f": 78.5,
-    "chl": 0.444,
-    "depth_ft": 223,
-    "cur_kt": 0.75,
-    "convergence": 0.001,
-    "weed": 0.215,
-    "tags": [
-     "current edge",
-     "on structure"
-    ],
-    "near_structure": "Big Pine Reef (reef)",
-    "near_structure_nm": 0.23,
-    "spawn_score": 0.0,
-    "species": "wahoo",
-    "species_label": "Wahoo",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "blackfin",
-      "label": "Blackfin tuna",
-      "score": 0.83
-     },
-     {
-      "species": "sailfish",
-      "label": "Sailfish",
-      "score": 0.77
-     }
-    ],
-    "dist_home_nm": 44.0,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -81.16,
-     24.6
-    ]
-   },
-   "properties": {
-    "lat": 24.6,
-    "lon": -81.16,
-    "fish_score": 0.598,
-    "front": 0.804,
-    "structure": 0.421,
-    "sst_f": 78.5,
-    "chl": 0.597,
-    "depth_ft": 121,
-    "cur_kt": 0.99,
-    "convergence": 0.0,
-    "weed": 0.238,
-    "tags": [
-     "current edge",
-     "on structure"
-    ],
-    "near_structure": "Seven Mile Bridge Reef (reef)",
-    "near_structure_nm": 0.49,
-    "spawn_score": 0.0,
-    "species": "sailfish",
-    "species_label": "Sailfish",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "grouper",
-      "label": "Black / gag grouper",
-      "score": 1.0
-     },
-     {
-      "species": "mahi",
-      "label": "Mahi (dolphin)",
-      "score": 0.83
-     }
-    ],
-    "dist_home_nm": 34.7,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -80.1,
-     25.48
-    ]
-   },
-   "properties": {
-    "lat": 25.48,
-    "lon": -80.1,
-    "fish_score": 0.594,
-    "front": 0.546,
-    "structure": 0.691,
-    "sst_f": 79.1,
-    "chl": 0.45,
-    "depth_ft": 154,
-    "cur_kt": 1.14,
-    "convergence": 1.0,
-    "weed": 0.643,
-    "tags": [
-     "convergence/accumulation",
-     "likely weed line",
-     "on structure"
-    ],
-    "near_structure": "Turbine Stacks (reef)",
-    "near_structure_nm": 0.53,
-    "spawn_score": 0.0,
-    "species": "mahi",
-    "species_label": "Mahi (dolphin)",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "sailfish",
-      "label": "Sailfish",
-      "score": 0.93
-     },
-     {
-      "species": "wahoo",
-      "label": "Wahoo",
-      "score": 0.93
-     }
-    ],
-    "dist_home_nm": 44.3,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -80.82,
-     24.72
-    ]
-   },
-   "properties": {
-    "lat": 24.72,
-    "lon": -80.82,
-    "fish_score": 0.576,
-    "front": 0.677,
-    "structure": 0.416,
-    "sst_f": 78.2,
-    "chl": 0.603,
-    "depth_ft": 115,
-    "cur_kt": 1.06,
-    "convergence": 0.028,
-    "weed": 0.215,
-    "tags": [
-     "current edge",
-     "on structure"
-    ],
-    "near_structure": "Long Key Reef #2 (reef)",
-    "near_structure_nm": 0.62,
-    "spawn_score": 0.0,
-    "species": "sailfish",
-    "species_label": "Sailfish",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "grouper",
-      "label": "Black / gag grouper",
-      "score": 1.0
-     },
-     {
-      "species": "mahi",
-      "label": "Mahi (dolphin)",
-      "score": 0.83
-     }
-    ],
-    "dist_home_nm": 15.9,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -80.16,
-     25.3
-    ]
-   },
-   "properties": {
-    "lat": 25.3,
-    "lon": -80.16,
-    "fish_score": 0.575,
-    "front": 0.556,
-    "structure": 0.556,
-    "sst_f": 79.0,
-    "chl": 0.463,
-    "depth_ft": 92,
-    "cur_kt": 1.14,
-    "convergence": 1.0,
-    "weed": 0.667,
-    "tags": [
-     "convergence/accumulation",
-     "likely weed line",
-     "on structure"
-    ],
-    "near_structure": "Alva Chapman Reef (reef)",
-    "near_structure_nm": 0.56,
-    "spawn_score": 0.0,
-    "species": "mahi",
-    "species_label": "Mahi (dolphin)",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "sailfish",
-      "label": "Sailfish",
-      "score": 0.93
-     },
-     {
-      "species": "grouper",
-      "label": "Black / gag grouper",
-      "score": 0.93
-     }
-    ],
-    "dist_home_nm": 34.3,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -81.04,
-     24.64
-    ]
-   },
-   "properties": {
-    "lat": 24.64,
-    "lon": -81.04,
-    "fish_score": 0.56,
-    "front": 0.82,
-    "structure": 0.412,
-    "sst_f": 78.4,
-    "chl": 0.736,
-    "depth_ft": 62,
-    "cur_kt": 0.99,
-    "convergence": 0.0,
-    "weed": 0.834,
-    "tags": [
-     "current edge",
-     "likely weed line"
-    ],
-    "near_structure": null,
-    "near_structure_nm": null,
-    "spawn_score": 0.0,
-    "species": "sailfish",
-    "species_label": "Sailfish",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "grouper",
-      "label": "Black / gag grouper",
-      "score": 0.91
-     },
-     {
-      "species": "mahi",
-      "label": "Mahi (dolphin)",
-      "score": 0.9
-     }
-    ],
-    "dist_home_nm": 28.0,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -80.92,
-     25.04
-    ]
-   },
-   "properties": {
-    "lat": 25.04,
-    "lon": -80.92,
-    "fish_score": 0.56,
-    "front": 0.7,
-    "structure": 0.687,
-    "sst_f": 74.3,
-    "chl": 12.854,
-    "depth_ft": 148,
-    "cur_kt": 1.45,
-    "convergence": 0.656,
-    "weed": 1.0,
-    "tags": [
-     "convergence/accumulation",
-     "likely weed line"
-    ],
-    "near_structure": null,
-    "near_structure_nm": null,
-    "spawn_score": 0.0,
-    "species": "mahi",
-    "species_label": "Mahi (dolphin)",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "sailfish",
-      "label": "Sailfish",
-      "score": 0.93
-     },
-     {
-      "species": "kingfish",
-      "label": "King mackerel",
-      "score": 0.93
-     }
-    ],
-    "dist_home_nm": 17.3,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -81.4,
-     24.52
-    ]
-   },
-   "properties": {
-    "lat": 24.52,
-    "lon": -81.4,
-    "fish_score": 0.553,
-    "front": 0.718,
-    "structure": 0.492,
-    "sst_f": 78.3,
-    "chl": 0.436,
-    "depth_ft": 253,
-    "cur_kt": 0.75,
-    "convergence": 0.001,
-    "weed": 0.738,
-    "tags": [
-     "current edge",
-     "likely weed line"
-    ],
-    "near_structure": null,
-    "near_structure_nm": null,
-    "spawn_score": 0.0,
-    "species": "mahi",
-    "species_label": "Mahi (dolphin)",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "sailfish",
-      "label": "Sailfish",
-      "score": 0.93
-     },
-     {
-      "species": "wahoo",
-      "label": "Wahoo",
-      "score": 0.93
-     }
-    ],
-    "dist_home_nm": 48.4,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -80.58,
-     24.86
-    ]
-   },
-   "properties": {
-    "lat": 24.86,
-    "lon": -80.58,
-    "fish_score": 0.551,
-    "front": 0.593,
-    "structure": 0.459,
-    "sst_f": 78.0,
-    "chl": 0.555,
-    "depth_ft": 125,
-    "cur_kt": 0.79,
-    "convergence": 0.0,
-    "weed": 0.69,
-    "tags": [
-     "current edge",
-     "likely weed line",
-     "on structure"
-    ],
-    "near_structure": "Alexander Barge (reef)",
-    "near_structure_nm": 0.64,
-    "spawn_score": 0.0,
-    "species": "kingfish",
-    "species_label": "King mackerel",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "mahi",
-      "label": "Mahi (dolphin)",
-      "score": 0.83
-     },
-     {
-      "species": "sailfish",
-      "label": "Sailfish",
-      "score": 0.77
-     }
-    ],
-    "dist_home_nm": 4.5,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -80.5,
-     24.92
-    ]
-   },
-   "properties": {
-    "lat": 24.92,
-    "lon": -80.5,
-    "fish_score": 0.548,
-    "front": 0.607,
-    "structure": 0.437,
-    "sst_f": 78.0,
-    "chl": 0.575,
-    "depth_ft": 62,
-    "cur_kt": 0.79,
-    "convergence": 0.0,
-    "weed": 0.333,
-    "tags": [
-     "current edge",
-     "on structure"
-    ],
-    "near_structure": "Davis Reef (reef)",
-    "near_structure_nm": 0.52,
-    "spawn_score": 0.0,
-    "species": "kingfish",
-    "species_label": "King mackerel",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "grouper",
-      "label": "Black / gag grouper",
-      "score": 0.77
-     },
      {
       "species": "mutton",
       "label": "Mutton snapper",
-      "score": 0.64
-     }
-    ],
-    "dist_home_nm": 7.1,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -80.08,
-     25.56
-    ]
-   },
-   "properties": {
-    "lat": 25.56,
-    "lon": -80.08,
-    "fish_score": 0.543,
-    "front": 0.555,
-    "structure": 0.856,
-    "sst_f": 79.2,
-    "chl": 0.319,
-    "depth_ft": 217,
-    "cur_kt": 1.11,
-    "convergence": 0.302,
-    "weed": 0.786,
-    "tags": [
-     "likely weed line",
-     "on structure"
-    ],
-    "near_structure": "Railroad Barge (reef)",
-    "near_structure_nm": 0.64,
-    "spawn_score": 0.0,
-    "species": "wahoo",
-    "species_label": "Wahoo",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "grouper",
-      "label": "Black / gag grouper",
-      "score": 1.0
-     },
-     {
-      "species": "mahi",
-      "label": "Mahi (dolphin)",
-      "score": 0.83
-     }
-    ],
-    "dist_home_nm": 48.7,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -80.76,
-     24.74
-    ]
-   },
-   "properties": {
-    "lat": 24.74,
-    "lon": -80.76,
-    "fish_score": 0.533,
-    "front": 0.664,
-    "structure": 0.481,
-    "sst_f": 78.2,
-    "chl": 0.463,
-    "depth_ft": 131,
-    "cur_kt": 1.06,
-    "convergence": 0.028,
-    "weed": 0.429,
-    "tags": [
-     "current edge",
-     "likely weed line"
-    ],
-    "near_structure": null,
-    "near_structure_nm": null,
-    "spawn_score": 0.0,
-    "species": "mahi",
-    "species_label": "Mahi (dolphin)",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "sailfish",
-      "label": "Sailfish",
-      "score": 0.93
-     },
-     {
-      "species": "wahoo",
-      "label": "Wahoo",
-      "score": 0.71
-     }
-    ],
-    "dist_home_nm": 12.9,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -80.9,
-     24.68
-    ]
-   },
-   "properties": {
-    "lat": 24.68,
-    "lon": -80.9,
-    "fish_score": 0.529,
-    "front": 0.691,
-    "structure": 0.445,
-    "sst_f": 78.4,
-    "chl": 0.536,
-    "depth_ft": 105,
-    "cur_kt": 1.06,
-    "convergence": 0.028,
-    "weed": 0.285,
-    "tags": [
-     "current edge"
-    ],
-    "near_structure": null,
-    "near_structure_nm": null,
-    "spawn_score": 0.0,
-    "species": "sailfish",
-    "species_label": "Sailfish",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "mahi",
-      "label": "Mahi (dolphin)",
       "score": 0.83
      },
      {
-      "species": "grouper",
-      "label": "Black / gag grouper",
-      "score": 0.71
+      "species": "yellowtail",
+      "label": "Yellowtail snapper",
+      "score": 0.83
      }
     ],
-    "dist_home_nm": 20.6,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -81.52,
-     24.52
-    ]
-   },
-   "properties": {
-    "lat": 24.52,
-    "lon": -81.52,
-    "fish_score": 0.527,
-    "front": 0.881,
-    "structure": 0.392,
-    "sst_f": 77.6,
-    "chl": 0.721,
-    "depth_ft": 72,
-    "cur_kt": 0.43,
-    "convergence": 0.0,
-    "weed": 0.0,
-    "tags": [
-     "current edge"
-    ],
-    "near_structure": "Wilkes Barre-Stern Section (reef)",
-    "near_structure_nm": 2.77,
-    "spawn_score": 0.0,
-    "species": "kingfish",
-    "species_label": "King mackerel",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "sailfish",
-      "label": "Sailfish",
-      "score": 0.9
-     },
-     {
-      "species": "grouper",
-      "label": "Black / gag grouper",
-      "score": 0.71
-     }
-    ],
-    "dist_home_nm": 54.2,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -81.22,
-     24.58
-    ]
-   },
-   "properties": {
-    "lat": 24.58,
-    "lon": -81.22,
-    "fish_score": 0.521,
-    "front": 0.738,
-    "structure": 0.48,
-    "sst_f": 78.5,
-    "chl": 0.502,
-    "depth_ft": 135,
-    "cur_kt": 0.99,
-    "convergence": 0.0,
-    "weed": 0.477,
-    "tags": [
-     "current edge",
-     "likely weed line"
-    ],
-    "near_structure": null,
-    "near_structure_nm": null,
-    "spawn_score": 0.0,
-    "species": "mahi",
-    "species_label": "Mahi (dolphin)",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "sailfish",
-      "label": "Sailfish",
-      "score": 0.93
-     },
-     {
-      "species": "wahoo",
-      "label": "Wahoo",
-      "score": 0.75
-     }
-    ],
-    "dist_home_nm": 38.1,
+    "dist_home_nm": 23.8,
     "flags": [],
     "protected": false
    }
@@ -922,14 +135,14 @@
    "properties": {
     "lat": 24.42,
     "lon": -82.04,
-    "fish_score": 0.519,
-    "front": 0.623,
+    "fish_score": 0.679,
+    "front": 0.615,
     "structure": 0.622,
     "sst_f": 78.1,
     "chl": 0.462,
     "depth_ft": 276,
-    "cur_kt": 1.46,
-    "convergence": 0.0,
+    "cur_kt": null,
+    "convergence": null,
     "weed": 0.0,
     "tags": [
      "on structure"
@@ -963,192 +176,45 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -81.34,
-     24.62
+     -81.46,
+     24.52
     ]
    },
    "properties": {
-    "lat": 24.62,
-    "lon": -81.34,
-    "fish_score": 0.517,
-    "front": 0.971,
-    "structure": 0.078,
-    "sst_f": 77.0,
-    "chl": 1.498,
-    "depth_ft": 30,
-    "cur_kt": 0.75,
-    "convergence": 0.001,
-    "weed": 0.0,
+    "lat": 24.52,
+    "lon": -81.46,
+    "fish_score": 0.669,
+    "front": 0.818,
+    "structure": 0.48,
+    "sst_f": 78.3,
+    "chl": 0.551,
+    "depth_ft": 161,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 0.1,
     "tags": [
-     "current edge"
-    ],
-    "near_structure": null,
-    "near_structure_nm": null,
-    "spawn_score": 0.0,
-    "species": "kingfish",
-    "species_label": "King mackerel",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "yellowtail",
-      "label": "Yellowtail snapper",
-      "score": 0.67
-     },
-     {
-      "species": "graysnapper",
-      "label": "Gray snapper",
-      "score": 0.67
-     }
-    ],
-    "dist_home_nm": 42.7,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -81.28,
-     24.6
-    ]
-   },
-   "properties": {
-    "lat": 24.6,
-    "lon": -81.28,
-    "fish_score": 0.516,
-    "front": 0.704,
-    "structure": 0.027,
-    "sst_f": 77.8,
-    "chl": 0.891,
-    "depth_ft": 39,
-    "cur_kt": 0.75,
-    "convergence": 0.001,
-    "weed": 0.429,
-    "tags": [
-     "current edge",
-     "likely weed line",
      "on structure"
     ],
-    "near_structure": "Bahia Honda  Reef (reef)",
-    "near_structure_nm": 0.59,
+    "near_structure": "Adolphus Busch Sr (reef)",
+    "near_structure_nm": 0.65,
     "spawn_score": 0.0,
-    "species": "kingfish",
-    "species_label": "King mackerel",
+    "species": "wahoo",
+    "species_label": "Wahoo",
     "mode": "troll",
     "spawning": false,
     "also": [
-     {
-      "species": "yellowtail",
-      "label": "Yellowtail snapper",
-      "score": 0.65
-     },
-     {
-      "species": "graysnapper",
-      "label": "Gray snapper",
-      "score": 0.65
-     }
-    ],
-    "dist_home_nm": 40.3,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -81.1,
-     24.62
-    ]
-   },
-   "properties": {
-    "lat": 24.62,
-    "lon": -81.1,
-    "fish_score": 0.515,
-    "front": 0.805,
-    "structure": 0.407,
-    "sst_f": 78.5,
-    "chl": 0.567,
-    "depth_ft": 115,
-    "cur_kt": 0.99,
-    "convergence": 0.0,
-    "weed": 0.167,
-    "tags": [
-     "current edge"
-    ],
-    "near_structure": null,
-    "near_structure_nm": null,
-    "spawn_score": 0.0,
-    "species": "sailfish",
-    "species_label": "Sailfish",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "mahi",
-      "label": "Mahi (dolphin)",
-      "score": 0.83
-     },
      {
       "species": "grouper",
       "label": "Black / gag grouper",
-      "score": 0.71
-     }
-    ],
-    "dist_home_nm": 31.3,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -81.4,
-     24.62
-    ]
-   },
-   "properties": {
-    "lat": 24.62,
-    "lon": -81.4,
-    "fish_score": 0.513,
-    "front": 0.847,
-    "structure": 0.046,
-    "sst_f": 76.6,
-    "chl": 2.044,
-    "depth_ft": 3,
-    "cur_kt": 0.75,
-    "convergence": 0.001,
-    "weed": 1.0,
-    "tags": [
-     "current edge",
-     "likely weed line"
-    ],
-    "near_structure": null,
-    "near_structure_nm": null,
-    "spawn_score": 0.0,
-    "species": "kingfish",
-    "species_label": "King mackerel",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "graysnapper",
-      "label": "Gray snapper",
-      "score": 0.93
+      "score": 1.0
      },
      {
-      "species": "yellowtail",
-      "label": "Yellowtail snapper",
-      "score": 0.73
+      "species": "mutton",
+      "label": "Mutton snapper",
+      "score": 0.83
      }
     ],
-    "dist_home_nm": 45.7,
+    "dist_home_nm": 51.2,
     "flags": [],
     "protected": false
    }
@@ -1158,175 +224,27 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -81.74,
+     -81.6,
      24.46
     ]
    },
    "properties": {
     "lat": 24.46,
-    "lon": -81.74,
-    "fish_score": 0.512,
-    "front": 0.657,
-    "structure": 0.461,
-    "sst_f": 77.6,
-    "chl": 0.533,
-    "depth_ft": 154,
-    "cur_kt": 1.6,
-    "convergence": 0.119,
-    "weed": 0.0,
+    "lon": -81.6,
+    "fish_score": 0.64,
+    "front": 0.611,
+    "structure": 0.46,
+    "sst_f": 79.0,
+    "chl": 0.378,
+    "depth_ft": 322,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 0.155,
     "tags": [
      "on structure"
     ],
-    "near_structure": "Hoyt Vandenberg (reef)",
-    "near_structure_nm": 0.19,
-    "spawn_score": 0.0,
-    "species": "wahoo",
-    "species_label": "Wahoo",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "kingfish",
-      "label": "King mackerel",
-      "score": 1.0
-     },
-     {
-      "species": "grouper",
-      "label": "Black / gag grouper",
-      "score": 1.0
-     }
-    ],
-    "dist_home_nm": 66.6,
-    "flags": [
-     "PROTECTED: No-take reserve: Western Sambo Ecological Reserve \u2014 do not fish"
-    ],
-    "protected": true
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -80.38,
-     24.98
-    ]
-   },
-   "properties": {
-    "lat": 24.98,
-    "lon": -80.38,
-    "fish_score": 0.502,
-    "front": 0.488,
-    "structure": 0.329,
-    "sst_f": 78.4,
-    "chl": 0.34,
-    "depth_ft": 174,
-    "cur_kt": 1.97,
-    "convergence": 0.144,
-    "weed": 0.69,
-    "tags": [
-     "likely weed line",
-     "on structure"
-    ],
-    "near_structure": "Duane (reef)",
-    "near_structure_nm": 0.59,
-    "spawn_score": 0.0,
-    "species": "wahoo",
-    "species_label": "Wahoo",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "grouper",
-      "label": "Black / gag grouper",
-      "score": 1.0
-     },
-     {
-      "species": "mahi",
-      "label": "Mahi (dolphin)",
-      "score": 0.83
-     }
-    ],
-    "dist_home_nm": 14.1,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -80.88,
-     25.1
-    ]
-   },
-   "properties": {
-    "lat": 25.1,
-    "lon": -80.88,
-    "fish_score": 0.498,
-    "front": 0.59,
-    "structure": 0.51,
-    "sst_f": 74.3,
-    "chl": 10.692,
-    "depth_ft": 249,
-    "cur_kt": 1.45,
-    "convergence": 0.656,
-    "weed": 1.0,
-    "tags": [
-     "convergence/accumulation",
-     "likely weed line"
-    ],
-    "near_structure": null,
-    "near_structure_nm": null,
-    "spawn_score": 0.0,
-    "species": "mahi",
-    "species_label": "Mahi (dolphin)",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "sailfish",
-      "label": "Sailfish",
-      "score": 0.93
-     },
-     {
-      "species": "wahoo",
-      "label": "Wahoo",
-      "score": 0.93
-     }
-    ],
-    "dist_home_nm": 17.4,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -81.56,
-     24.48
-    ]
-   },
-   "properties": {
-    "lat": 24.48,
-    "lon": -81.56,
-    "fish_score": 0.497,
-    "front": 0.638,
-    "structure": 0.541,
-    "sst_f": 78.0,
-    "chl": 0.441,
-    "depth_ft": 246,
-    "cur_kt": 1.6,
-    "convergence": 0.119,
-    "weed": 0.19,
-    "tags": [
-     "on structure"
-    ],
-    "near_structure": "Wilkes Barre-Bow Section (reef)",
-    "near_structure_nm": 0.47,
+    "near_structure": "USS Kendrick (DD-612) (reef)",
+    "near_structure_nm": 0.06,
     "spawn_score": 0.0,
     "species": "wahoo",
     "species_label": "Wahoo",
@@ -1344,7 +262,7 @@
       "score": 0.83
      }
     ],
-    "dist_home_nm": 57.2,
+    "dist_home_nm": 59.7,
     "flags": [],
     "protected": false
    }
@@ -1354,46 +272,45 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -80.96,
-     25.08
+     -80.12,
+     25.38
     ]
    },
    "properties": {
-    "lat": 25.08,
-    "lon": -80.96,
-    "fish_score": 0.486,
-    "front": 0.447,
-    "structure": 0.777,
-    "sst_f": 73.6,
-    "chl": 6.322,
-    "depth_ft": 226,
-    "cur_kt": 1.45,
-    "convergence": 0.656,
-    "weed": 1.0,
+    "lat": 25.38,
+    "lon": -80.12,
+    "fish_score": 0.637,
+    "front": 0.518,
+    "structure": 0.674,
+    "sst_f": 78.7,
+    "chl": 0.35,
+    "depth_ft": 266,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 0.186,
     "tags": [
-     "convergence/accumulation",
-     "likely weed line"
+     "on structure"
     ],
-    "near_structure": null,
-    "near_structure_nm": null,
+    "near_structure": "Scott Mason-Chaite (reef)",
+    "near_structure_nm": 0.3,
     "spawn_score": 0.0,
-    "species": "sailfish",
-    "species_label": "Sailfish",
+    "species": "wahoo",
+    "species_label": "Wahoo",
     "mode": "troll",
     "spawning": false,
     "also": [
-     {
-      "species": "wahoo",
-      "label": "Wahoo",
-      "score": 1.0
-     },
      {
       "species": "grouper",
       "label": "Black / gag grouper",
       "score": 1.0
+     },
+     {
+      "species": "blackfin",
+      "label": "Blackfin tuna",
+      "score": 0.83
      }
     ],
-    "dist_home_nm": 20.4,
+    "dist_home_nm": 39.1,
     "flags": [],
     "protected": false
    }
@@ -1403,124 +320,27 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -81.26,
-     24.54
+     -80.92,
+     25.04
     ]
    },
    "properties": {
-    "lat": 24.54,
-    "lon": -81.26,
-    "fish_score": 0.486,
-    "front": 0.559,
-    "structure": 0.48,
-    "sst_f": 78.9,
-    "chl": 0.43,
-    "depth_ft": 292,
-    "cur_kt": 0.75,
-    "convergence": 0.001,
-    "weed": 0.548,
+    "lat": 25.04,
+    "lon": -80.92,
+    "fish_score": 0.63,
+    "front": 0.654,
+    "structure": 0.687,
+    "sst_f": 74.5,
+    "chl": 12.854,
+    "depth_ft": 148,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 1.0,
     "tags": [
-     "current edge",
      "likely weed line"
     ],
     "near_structure": null,
     "near_structure_nm": null,
-    "spawn_score": 0.0,
-    "species": "mahi",
-    "species_label": "Mahi (dolphin)",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "sailfish",
-      "label": "Sailfish",
-      "score": 0.93
-     },
-     {
-      "species": "wahoo",
-      "label": "Wahoo",
-      "score": 0.93
-     }
-    ],
-    "dist_home_nm": 41.2,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -80.64,
-     24.82
-    ]
-   },
-   "properties": {
-    "lat": 24.82,
-    "lon": -80.64,
-    "fish_score": 0.483,
-    "front": 0.627,
-    "structure": 0.477,
-    "sst_f": 78.0,
-    "chl": 0.522,
-    "depth_ft": 141,
-    "cur_kt": 0.79,
-    "convergence": 0.0,
-    "weed": 0.285,
-    "tags": [
-     "current edge"
-    ],
-    "near_structure": null,
-    "near_structure_nm": null,
-    "spawn_score": 0.0,
-    "species": "sailfish",
-    "species_label": "Sailfish",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "kingfish",
-      "label": "King mackerel",
-      "score": 1.0
-     },
-     {
-      "species": "wahoo",
-      "label": "Wahoo",
-      "score": 0.89
-     }
-    ],
-    "dist_home_nm": 6.0,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -81.62,
-     24.5
-    ]
-   },
-   "properties": {
-    "lat": 24.5,
-    "lon": -81.62,
-    "fish_score": 0.483,
-    "front": 0.785,
-    "structure": 0.309,
-    "sst_f": 77.4,
-    "chl": 0.774,
-    "depth_ft": 62,
-    "cur_kt": 0.43,
-    "convergence": 0.0,
-    "weed": 0.0,
-    "tags": [
-     "current edge"
-    ],
-    "near_structure": "USS Kendrick (DD-612) (reef)",
-    "near_structure_nm": 2.61,
     "spawn_score": 0.0,
     "species": "kingfish",
     "species_label": "King mackerel",
@@ -1528,17 +348,633 @@
     "spawning": false,
     "also": [
      {
-      "species": "sailfish",
-      "label": "Sailfish",
-      "score": 0.78
+      "species": "grouper",
+      "label": "Black / gag grouper",
+      "score": 1.0
      },
+     {
+      "species": "wahoo",
+      "label": "Wahoo",
+      "score": 0.97
+     }
+    ],
+    "dist_home_nm": 17.3,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.32,
+     24.54
+    ]
+   },
+   "properties": {
+    "lat": 24.54,
+    "lon": -81.32,
+    "fish_score": 0.618,
+    "front": 0.577,
+    "structure": 0.441,
+    "sst_f": 78.4,
+    "chl": 0.417,
+    "depth_ft": 223,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 0.045,
+    "tags": [
+     "on structure"
+    ],
+    "near_structure": "Big Pine Reef (reef)",
+    "near_structure_nm": 0.23,
+    "spawn_score": 0.0,
+    "species": "wahoo",
+    "species_label": "Wahoo",
+    "mode": "troll",
+    "spawning": false,
+    "also": [
      {
       "species": "grouper",
       "label": "Black / gag grouper",
-      "score": 0.71
+      "score": 1.0
+     },
+     {
+      "species": "blackfin",
+      "label": "Blackfin tuna",
+      "score": 0.83
      }
     ],
-    "dist_home_nm": 59.6,
+    "dist_home_nm": 44.0,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.16,
+     24.6
+    ]
+   },
+   "properties": {
+    "lat": 24.6,
+    "lon": -81.16,
+    "fish_score": 0.608,
+    "front": 0.654,
+    "structure": 0.421,
+    "sst_f": 78.3,
+    "chl": 0.599,
+    "depth_ft": 121,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 0.05,
+    "tags": [
+     "on structure"
+    ],
+    "near_structure": "Seven Mile Bridge Reef (reef)",
+    "near_structure_nm": 0.49,
+    "spawn_score": 0.0,
+    "species": "grouper",
+    "species_label": "Black / gag grouper",
+    "mode": "bottom",
+    "spawning": false,
+    "also": [
+     {
+      "species": "mutton",
+      "label": "Mutton snapper",
+      "score": 0.83
+     },
+     {
+      "species": "yellowtail",
+      "label": "Yellowtail snapper",
+      "score": 0.83
+     }
+    ],
+    "dist_home_nm": 34.7,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.56,
+     24.5
+    ]
+   },
+   "properties": {
+    "lat": 24.5,
+    "lon": -81.56,
+    "fish_score": 0.606,
+    "front": 0.784,
+    "structure": 0.461,
+    "sst_f": 78.3,
+    "chl": 0.573,
+    "depth_ft": 102,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 0.115,
+    "tags": [],
+    "near_structure": "Wilkes Barre-Bow Section (reef)",
+    "near_structure_nm": 0.98,
+    "spawn_score": 0.0,
+    "species": "sailfish",
+    "species_label": "Sailfish",
+    "mode": "troll",
+    "spawning": false,
+    "also": [
+     {
+      "species": "grouper",
+      "label": "Black / gag grouper",
+      "score": 1.0
+     },
+     {
+      "species": "mahi",
+      "label": "Mahi (dolphin)",
+      "score": 0.83
+     }
+    ],
+    "dist_home_nm": 56.6,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.08,
+     25.54
+    ]
+   },
+   "properties": {
+    "lat": 25.54,
+    "lon": -80.08,
+    "fish_score": 0.605,
+    "front": 0.466,
+    "structure": 0.836,
+    "sst_f": 78.3,
+    "chl": 0.297,
+    "depth_ft": 256,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 0.176,
+    "tags": [
+     "on structure"
+    ],
+    "near_structure": "Pioneer One (reef)",
+    "near_structure_nm": 0.53,
+    "spawn_score": 0.0,
+    "species": "wahoo",
+    "species_label": "Wahoo",
+    "mode": "troll",
+    "spawning": false,
+    "also": [
+     {
+      "species": "grouper",
+      "label": "Black / gag grouper",
+      "score": 1.0
+     },
+     {
+      "species": "blackfin",
+      "label": "Blackfin tuna",
+      "score": 0.83
+     }
+    ],
+    "dist_home_nm": 47.7,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.38,
+     25.0
+    ]
+   },
+   "properties": {
+    "lat": 25.0,
+    "lon": -80.38,
+    "fish_score": 0.603,
+    "front": 0.578,
+    "structure": 0.353,
+    "sst_f": 78.6,
+    "chl": 0.454,
+    "depth_ft": 92,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 0.155,
+    "tags": [
+     "on structure"
+    ],
+    "near_structure": "Bibb (reef)",
+    "near_structure_nm": 0.29,
+    "spawn_score": 0.0,
+    "species": "grouper",
+    "species_label": "Black / gag grouper",
+    "mode": "bottom",
+    "spawning": false,
+    "also": [
+     {
+      "species": "mutton",
+      "label": "Mutton snapper",
+      "score": 0.83
+     },
+     {
+      "species": "yellowtail",
+      "label": "Yellowtail snapper",
+      "score": 0.83
+     }
+    ],
+    "dist_home_nm": 14.4,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.5,
+     24.92
+    ]
+   },
+   "properties": {
+    "lat": 24.92,
+    "lon": -80.5,
+    "fish_score": 0.597,
+    "front": 0.626,
+    "structure": 0.437,
+    "sst_f": 78.6,
+    "chl": 0.575,
+    "depth_ft": 62,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 0.095,
+    "tags": [
+     "on structure"
+    ],
+    "near_structure": "Davis Reef (reef)",
+    "near_structure_nm": 0.52,
+    "spawn_score": 0.0,
+    "species": "grouper",
+    "species_label": "Black / gag grouper",
+    "mode": "bottom",
+    "spawning": false,
+    "also": [
+     {
+      "species": "mutton",
+      "label": "Mutton snapper",
+      "score": 0.83
+     },
+     {
+      "species": "yellowtail",
+      "label": "Yellowtail snapper",
+      "score": 0.83
+     }
+    ],
+    "dist_home_nm": 7.1,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.86,
+     24.44
+    ]
+   },
+   "properties": {
+    "lat": 24.44,
+    "lon": -81.86,
+    "fish_score": 0.587,
+    "front": 0.741,
+    "structure": 0.503,
+    "sst_f": 78.4,
+    "chl": 0.6,
+    "depth_ft": 102,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 0.025,
+    "tags": [],
+    "near_structure": "Stargazer Reef (reef)",
+    "near_structure_nm": 0.97,
+    "spawn_score": 0.0,
+    "species": "grouper",
+    "species_label": "Black / gag grouper",
+    "mode": "bottom",
+    "spawning": false,
+    "also": [
+     {
+      "species": "mutton",
+      "label": "Mutton snapper",
+      "score": 0.83
+     },
+     {
+      "species": "yellowtail",
+      "label": "Yellowtail snapper",
+      "score": 0.83
+     }
+    ],
+    "dist_home_nm": 73.0,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.66,
+     24.48
+    ]
+   },
+   "properties": {
+    "lat": 24.48,
+    "lon": -81.66,
+    "fish_score": 0.587,
+    "front": 0.806,
+    "structure": 0.507,
+    "sst_f": 78.4,
+    "chl": 0.593,
+    "depth_ft": 115,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 0.015,
+    "tags": [],
+    "near_structure": null,
+    "near_structure_nm": null,
+    "spawn_score": 0.0,
+    "species": "grouper",
+    "species_label": "Black / gag grouper",
+    "mode": "bottom",
+    "spawning": false,
+    "also": [
+     {
+      "species": "mutton",
+      "label": "Mutton snapper",
+      "score": 0.83
+     },
+     {
+      "species": "yellowtail",
+      "label": "Yellowtail snapper",
+      "score": 0.83
+     }
+    ],
+    "dist_home_nm": 62.1,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.58,
+     24.86
+    ]
+   },
+   "properties": {
+    "lat": 24.86,
+    "lon": -80.58,
+    "fish_score": 0.587,
+    "front": 0.634,
+    "structure": 0.459,
+    "sst_f": 78.8,
+    "chl": 0.555,
+    "depth_ft": 125,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 0.145,
+    "tags": [
+     "on structure"
+    ],
+    "near_structure": "Alexander Barge (reef)",
+    "near_structure_nm": 0.64,
+    "spawn_score": 0.0,
+    "species": "grouper",
+    "species_label": "Black / gag grouper",
+    "mode": "bottom",
+    "spawning": false,
+    "also": [
+     {
+      "species": "mutton",
+      "label": "Mutton snapper",
+      "score": 0.83
+     },
+     {
+      "species": "yellowtail",
+      "label": "Yellowtail snapper",
+      "score": 0.83
+     }
+    ],
+    "dist_home_nm": 4.5,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.38,
+     24.62
+    ]
+   },
+   "properties": {
+    "lat": 24.62,
+    "lon": -81.38,
+    "fish_score": 0.586,
+    "front": 0.913,
+    "structure": 0.06,
+    "sst_f": 76.8,
+    "chl": 1.863,
+    "depth_ft": 10,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 1.0,
+    "tags": [
+     "likely weed line"
+    ],
+    "near_structure": null,
+    "near_structure_nm": null,
+    "spawn_score": 0.0,
+    "species": "graysnapper",
+    "species_label": "Gray snapper",
+    "mode": "bottom",
+    "spawning": false,
+    "also": [
+     {
+      "species": "kingfish",
+      "label": "King mackerel",
+      "score": 0.8
+     },
+     {
+      "species": "yellowtail",
+      "label": "Yellowtail snapper",
+      "score": 0.8
+     }
+    ],
+    "dist_home_nm": 44.7,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.1,
+     25.48
+    ]
+   },
+   "properties": {
+    "lat": 25.48,
+    "lon": -80.1,
+    "fish_score": 0.586,
+    "front": 0.492,
+    "structure": 0.691,
+    "sst_f": 78.4,
+    "chl": 0.45,
+    "depth_ft": 154,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 0.135,
+    "tags": [
+     "on structure"
+    ],
+    "near_structure": "Turbine Stacks (reef)",
+    "near_structure_nm": 0.53,
+    "spawn_score": 0.0,
+    "species": "wahoo",
+    "species_label": "Wahoo",
+    "mode": "troll",
+    "spawning": false,
+    "also": [
+     {
+      "species": "grouper",
+      "label": "Black / gag grouper",
+      "score": 1.0
+     },
+     {
+      "species": "mutton",
+      "label": "Mutton snapper",
+      "score": 0.83
+     }
+    ],
+    "dist_home_nm": 44.3,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.16,
+     25.3
+    ]
+   },
+   "properties": {
+    "lat": 25.3,
+    "lon": -80.16,
+    "fish_score": 0.577,
+    "front": 0.541,
+    "structure": 0.556,
+    "sst_f": 78.7,
+    "chl": 0.463,
+    "depth_ft": 92,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 0.141,
+    "tags": [
+     "on structure"
+    ],
+    "near_structure": "Alva Chapman Reef (reef)",
+    "near_structure_nm": 0.56,
+    "spawn_score": 0.0,
+    "species": "grouper",
+    "species_label": "Black / gag grouper",
+    "mode": "bottom",
+    "spawning": false,
+    "also": [
+     {
+      "species": "mutton",
+      "label": "Mutton snapper",
+      "score": 0.83
+     },
+     {
+      "species": "yellowtail",
+      "label": "Yellowtail snapper",
+      "score": 0.83
+     }
+    ],
+    "dist_home_nm": 34.3,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.04,
+     24.64
+    ]
+   },
+   "properties": {
+    "lat": 24.64,
+    "lon": -81.04,
+    "fish_score": 0.57,
+    "front": 0.779,
+    "structure": 0.412,
+    "sst_f": 78.7,
+    "chl": 0.832,
+    "depth_ft": 62,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 0.176,
+    "tags": [],
+    "near_structure": null,
+    "near_structure_nm": null,
+    "spawn_score": 0.0,
+    "species": "grouper",
+    "species_label": "Black / gag grouper",
+    "mode": "bottom",
+    "spawning": false,
+    "also": [
+     {
+      "species": "mutton",
+      "label": "Mutton snapper",
+      "score": 0.83
+     },
+     {
+      "species": "yellowtail",
+      "label": "Yellowtail snapper",
+      "score": 0.83
+     }
+    ],
+    "dist_home_nm": 28.0,
     "flags": [],
     "protected": false
    }
@@ -1555,14 +991,14 @@
    "properties": {
     "lat": 24.7,
     "lon": -81.88,
-    "fish_score": 0.477,
-    "front": 0.641,
+    "fish_score": 0.564,
+    "front": 0.696,
     "structure": 0.026,
-    "sst_f": 73.1,
+    "sst_f": 72.4,
     "chl": 1.193,
     "depth_ft": 39,
-    "cur_kt": 0.25,
-    "convergence": 0.0,
+    "cur_kt": null,
+    "convergence": null,
     "weed": 0.0,
     "tags": [
      "on structure"
@@ -1596,25 +1032,27 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -80.44,
-     24.96
+     -80.82,
+     24.72
     ]
    },
    "properties": {
-    "lat": 24.96,
-    "lon": -80.44,
-    "fish_score": 0.477,
-    "front": 0.589,
-    "structure": 0.507,
-    "sst_f": 78.1,
-    "chl": 0.72,
-    "depth_ft": 128,
-    "cur_kt": 1.97,
-    "convergence": 0.144,
-    "weed": 0.357,
-    "tags": [],
-    "near_structure": null,
-    "near_structure_nm": null,
+    "lat": 24.72,
+    "lon": -80.82,
+    "fish_score": 0.554,
+    "front": 0.587,
+    "structure": 0.416,
+    "sst_f": 78.9,
+    "chl": 0.615,
+    "depth_ft": 115,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 0.045,
+    "tags": [
+     "on structure"
+    ],
+    "near_structure": "Long Key Reef #2 (reef)",
+    "near_structure_nm": 0.62,
     "spawn_score": 0.0,
     "species": "grouper",
     "species_label": "Black / gag grouper",
@@ -1632,7 +1070,101 @@
       "score": 0.83
      }
     ],
-    "dist_home_nm": 10.6,
+    "dist_home_nm": 15.9,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.96,
+     25.08
+    ]
+   },
+   "properties": {
+    "lat": 25.08,
+    "lon": -80.96,
+    "fish_score": 0.544,
+    "front": 0.426,
+    "structure": 0.777,
+    "sst_f": 73.7,
+    "chl": 6.322,
+    "depth_ft": 226,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 1.0,
+    "tags": [
+     "likely weed line"
+    ],
+    "near_structure": null,
+    "near_structure_nm": null,
+    "spawn_score": 0.0,
+    "species": "wahoo",
+    "species_label": "Wahoo",
+    "mode": "troll",
+    "spawning": false,
+    "also": [
+     {
+      "species": "grouper",
+      "label": "Black / gag grouper",
+      "score": 1.0
+     },
+     {
+      "species": "blackfin",
+      "label": "Blackfin tuna",
+      "score": 0.83
+     }
+    ],
+    "dist_home_nm": 20.4,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.4,
+     24.54
+    ]
+   },
+   "properties": {
+    "lat": 24.54,
+    "lon": -81.4,
+    "fish_score": 0.541,
+    "front": 0.705,
+    "structure": 0.49,
+    "sst_f": 78.2,
+    "chl": 0.588,
+    "depth_ft": 92,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 0.05,
+    "tags": [],
+    "near_structure": null,
+    "near_structure_nm": null,
+    "spawn_score": 0.0,
+    "species": "sailfish",
+    "species_label": "Sailfish",
+    "mode": "troll",
+    "spawning": false,
+    "also": [
+     {
+      "species": "grouper",
+      "label": "Black / gag grouper",
+      "score": 1.0
+     },
+     {
+      "species": "mahi",
+      "label": "Mahi (dolphin)",
+      "score": 0.83
+     }
+    ],
+    "dist_home_nm": 47.8,
     "flags": [],
     "protected": false
    }
@@ -1649,35 +1181,33 @@
    "properties": {
     "lat": 24.6,
     "lon": -81.56,
-    "fish_score": 0.475,
-    "front": 0.961,
+    "fish_score": 0.535,
+    "front": 0.976,
     "structure": 0.06,
-    "sst_f": 76.0,
+    "sst_f": 76.2,
     "chl": 2.988,
     "depth_ft": 10,
-    "cur_kt": 0.43,
-    "convergence": 0.0,
+    "cur_kt": null,
+    "convergence": null,
     "weed": 0.0,
-    "tags": [
-     "current edge"
-    ],
+    "tags": [],
     "near_structure": null,
     "near_structure_nm": null,
     "spawn_score": 0.0,
-    "species": "kingfish",
-    "species_label": "King mackerel",
-    "mode": "troll",
+    "species": "graysnapper",
+    "species_label": "Gray snapper",
+    "mode": "bottom",
     "spawning": false,
     "also": [
      {
-      "species": "graysnapper",
-      "label": "Gray snapper",
-      "score": 0.88
+      "species": "kingfish",
+      "label": "King mackerel",
+      "score": 0.8
      },
      {
       "species": "yellowtail",
       "label": "Yellowtail snapper",
-      "score": 0.71
+      "score": 0.8
      }
     ],
     "dist_home_nm": 54.2,
@@ -1690,73 +1220,23 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -80.2,
-     25.2
+     -82.36,
+     24.42
     ]
    },
    "properties": {
-    "lat": 25.2,
-    "lon": -80.2,
-    "fish_score": 0.471,
-    "front": 0.554,
-    "structure": 0.437,
-    "sst_f": 78.8,
-    "chl": 0.415,
-    "depth_ft": 171,
-    "cur_kt": 1.95,
-    "convergence": 0.046,
-    "weed": 1.0,
-    "tags": [
-     "likely weed line"
-    ],
-    "near_structure": null,
-    "near_structure_nm": null,
-    "spawn_score": 0.0,
-    "species": "mahi",
-    "species_label": "Mahi (dolphin)",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "sailfish",
-      "label": "Sailfish",
-      "score": 0.85
-     },
-     {
-      "species": "wahoo",
-      "label": "Wahoo",
-      "score": 0.85
-     }
-    ],
-    "dist_home_nm": 28.8,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -80.7,
-     24.78
-    ]
-   },
-   "properties": {
-    "lat": 24.78,
-    "lon": -80.7,
-    "fish_score": 0.468,
-    "front": 0.619,
-    "structure": 0.438,
-    "sst_f": 78.1,
-    "chl": 0.497,
-    "depth_ft": 75,
-    "cur_kt": 0.79,
-    "convergence": 0.0,
-    "weed": 0.167,
-    "tags": [
-     "current edge"
-    ],
+    "lat": 24.42,
+    "lon": -82.36,
+    "fish_score": 0.52,
+    "front": 0.749,
+    "structure": 0.287,
+    "sst_f": 78.0,
+    "chl": 0.521,
+    "depth_ft": 180,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 0.0,
+    "tags": [],
     "near_structure": null,
     "near_structure_nm": null,
     "spawn_score": 0.0,
@@ -1766,65 +1246,17 @@
     "spawning": false,
     "also": [
      {
+      "species": "wahoo",
+      "label": "Wahoo",
+      "score": 1.0
+     },
+     {
       "species": "grouper",
       "label": "Black / gag grouper",
-      "score": 0.75
-     },
-     {
-      "species": "mahi",
-      "label": "Mahi (dolphin)",
-      "score": 0.72
+      "score": 1.0
      }
     ],
-    "dist_home_nm": 9.2,
-    "flags": [],
-    "protected": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -81.34,
-     24.68
-    ]
-   },
-   "properties": {
-    "lat": 24.68,
-    "lon": -81.34,
-    "fish_score": 0.464,
-    "front": 0.878,
-    "structure": 0.035,
-    "sst_f": 75.9,
-    "chl": 5.528,
-    "depth_ft": 7,
-    "cur_kt": 0.75,
-    "convergence": 0.001,
-    "weed": 0.0,
-    "tags": [
-     "current edge"
-    ],
-    "near_structure": null,
-    "near_structure_nm": null,
-    "spawn_score": 0.0,
-    "species": "kingfish",
-    "species_label": "King mackerel",
-    "mode": "troll",
-    "spawning": false,
-    "also": [
-     {
-      "species": "graysnapper",
-      "label": "Gray snapper",
-      "score": 0.9
-     },
-     {
-      "species": "yellowtail",
-      "label": "Yellowtail snapper",
-      "score": 0.71
-     }
-    ],
-    "dist_home_nm": 41.3,
+    "dist_home_nm": 99.0,
     "flags": [],
     "protected": false
    }
@@ -1841,17 +1273,16 @@
    "properties": {
     "lat": 25.06,
     "lon": -80.32,
-    "fish_score": 0.46,
-    "front": 0.566,
+    "fish_score": 0.518,
+    "front": 0.487,
     "structure": 0.426,
-    "sst_f": 78.4,
+    "sst_f": 78.5,
     "chl": 0.492,
     "depth_ft": 118,
-    "cur_kt": 1.61,
-    "convergence": 0.0,
-    "weed": 0.834,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 0.176,
     "tags": [
-     "likely weed line",
      "on structure"
     ],
     "near_structure": "Spiegel Grove (reef)",
@@ -1863,13 +1294,13 @@
     "spawning": false,
     "also": [
      {
-      "species": "mahi",
-      "label": "Mahi (dolphin)",
+      "species": "mutton",
+      "label": "Mutton snapper",
       "score": 0.83
      },
      {
-      "species": "mutton",
-      "label": "Mutton snapper",
+      "species": "yellowtail",
+      "label": "Yellowtail snapper",
       "score": 0.83
      }
     ],
@@ -1883,45 +1314,43 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -80.24,
-     25.14
+     -81.1,
+     24.62
     ]
    },
    "properties": {
-    "lat": 25.14,
-    "lon": -80.24,
-    "fish_score": 0.459,
-    "front": 0.519,
-    "structure": 0.53,
-    "sst_f": 78.7,
-    "chl": 0.354,
-    "depth_ft": 131,
-    "cur_kt": 1.95,
-    "convergence": 0.046,
-    "weed": 0.786,
-    "tags": [
-     "likely weed line"
-    ],
+    "lat": 24.62,
+    "lon": -81.1,
+    "fish_score": 0.514,
+    "front": 0.681,
+    "structure": 0.407,
+    "sst_f": 78.5,
+    "chl": 0.59,
+    "depth_ft": 115,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 0.035,
+    "tags": [],
     "near_structure": null,
     "near_structure_nm": null,
     "spawn_score": 0.0,
-    "species": "grouper",
-    "species_label": "Black / gag grouper",
-    "mode": "bottom",
+    "species": "sailfish",
+    "species_label": "Sailfish",
+    "mode": "troll",
     "spawning": false,
     "also": [
+     {
+      "species": "grouper",
+      "label": "Black / gag grouper",
+      "score": 1.0
+     },
      {
       "species": "mahi",
       "label": "Mahi (dolphin)",
       "score": 0.83
-     },
-     {
-      "species": "mutton",
-      "label": "Mutton snapper",
-      "score": 0.83
      }
     ],
-    "dist_home_nm": 25.0,
+    "dist_home_nm": 31.3,
     "flags": [],
     "protected": false
    }
@@ -1931,28 +1360,258 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -81.86,
-     24.44
+     -81.8,
+     24.48
     ]
    },
    "properties": {
-    "lat": 24.44,
-    "lon": -81.86,
-    "fish_score": 0.456,
-    "front": 0.756,
-    "structure": 0.503,
-    "sst_f": 77.8,
-    "chl": 0.564,
-    "depth_ft": 102,
-    "cur_kt": 1.49,
-    "convergence": 0.057,
+    "lat": 24.48,
+    "lon": -81.8,
+    "fish_score": 0.513,
+    "front": 0.826,
+    "structure": 0.163,
+    "sst_f": 77.9,
+    "chl": 0.765,
+    "depth_ft": 39,
+    "cur_kt": null,
+    "convergence": null,
     "weed": 0.0,
     "tags": [],
-    "near_structure": "Stargazer Reef (reef)",
-    "near_structure_nm": 0.97,
+    "near_structure": "Key West Tournament Reef (reef)",
+    "near_structure_nm": 2.22,
     "spawn_score": 0.0,
     "species": "kingfish",
     "species_label": "King mackerel",
+    "mode": "troll",
+    "spawning": false,
+    "also": [
+     {
+      "species": "yellowtail",
+      "label": "Yellowtail snapper",
+      "score": 0.84
+     },
+     {
+      "species": "graysnapper",
+      "label": "Gray snapper",
+      "score": 0.84
+     }
+    ],
+    "dist_home_nm": 69.1,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.74,
+     24.56
+    ]
+   },
+   "properties": {
+    "lat": 24.56,
+    "lon": -81.74,
+    "fish_score": 0.51,
+    "front": 0.935,
+    "structure": 0.056,
+    "sst_f": 76.2,
+    "chl": 2.069,
+    "depth_ft": 3,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 0.0,
+    "tags": [],
+    "near_structure": null,
+    "near_structure_nm": null,
+    "spawn_score": 0.0,
+    "species": "graysnapper",
+    "species_label": "Gray snapper",
+    "mode": "bottom",
+    "spawning": false,
+    "also": [
+     {
+      "species": "yellowtail",
+      "label": "Yellowtail snapper",
+      "score": 0.78
+     },
+     {
+      "species": "kingfish",
+      "label": "King mackerel",
+      "score": 0.76
+     }
+    ],
+    "dist_home_nm": 64.3,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.36,
+     24.32
+    ]
+   },
+   "properties": {
+    "lat": 24.32,
+    "lon": -82.36,
+    "fish_score": 0.51,
+    "front": 0.728,
+    "structure": 1.0,
+    "sst_f": 79.3,
+    "chl": 0.619,
+    "depth_ft": 686,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 0.0,
+    "tags": [],
+    "near_structure": null,
+    "near_structure_nm": null,
+    "spawn_score": 0.0,
+    "species": "wahoo",
+    "species_label": "Wahoo",
+    "mode": "troll",
+    "spawning": false,
+    "also": [
+     {
+      "species": "blackfin",
+      "label": "Blackfin tuna",
+      "score": 0.83
+     },
+     {
+      "species": "mahi",
+      "label": "Mahi (dolphin)",
+      "score": 0.59
+     }
+    ],
+    "dist_home_nm": 101.1,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.64,
+     24.82
+    ]
+   },
+   "properties": {
+    "lat": 24.82,
+    "lon": -80.64,
+    "fish_score": 0.507,
+    "front": 0.631,
+    "structure": 0.477,
+    "sst_f": 78.7,
+    "chl": 0.522,
+    "depth_ft": 141,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 0.06,
+    "tags": [],
+    "near_structure": null,
+    "near_structure_nm": null,
+    "spawn_score": 0.0,
+    "species": "sailfish",
+    "species_label": "Sailfish",
+    "mode": "troll",
+    "spawning": false,
+    "also": [
+     {
+      "species": "grouper",
+      "label": "Black / gag grouper",
+      "score": 1.0
+     },
+     {
+      "species": "wahoo",
+      "label": "Wahoo",
+      "score": 0.89
+     }
+    ],
+    "dist_home_nm": 6.0,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.9,
+     24.68
+    ]
+   },
+   "properties": {
+    "lat": 24.68,
+    "lon": -80.9,
+    "fish_score": 0.506,
+    "front": 0.644,
+    "structure": 0.445,
+    "sst_f": 79.0,
+    "chl": 0.555,
+    "depth_ft": 105,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 0.06,
+    "tags": [],
+    "near_structure": null,
+    "near_structure_nm": null,
+    "spawn_score": 0.0,
+    "species": "sailfish",
+    "species_label": "Sailfish",
+    "mode": "troll",
+    "spawning": false,
+    "also": [
+     {
+      "species": "grouper",
+      "label": "Black / gag grouper",
+      "score": 1.0
+     },
+     {
+      "species": "mahi",
+      "label": "Mahi (dolphin)",
+      "score": 0.83
+     }
+    ],
+    "dist_home_nm": 20.6,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.9,
+     25.12
+    ]
+   },
+   "properties": {
+    "lat": 25.12,
+    "lon": -80.9,
+    "fish_score": 0.505,
+    "front": 0.562,
+    "structure": 0.662,
+    "sst_f": 74.0,
+    "chl": 6.894,
+    "depth_ft": 177,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 0.0,
+    "tags": [],
+    "near_structure": null,
+    "near_structure_nm": null,
+    "spawn_score": 0.0,
+    "species": "wahoo",
+    "species_label": "Wahoo",
     "mode": "troll",
     "spawning": false,
     "also": [
@@ -1967,7 +1626,283 @@
       "score": 0.83
      }
     ],
-    "dist_home_nm": 73.0,
+    "dist_home_nm": 19.0,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.96,
+     24.52
+    ]
+   },
+   "properties": {
+    "lat": 24.52,
+    "lon": -81.96,
+    "fish_score": 0.502,
+    "front": 0.911,
+    "structure": 0.052,
+    "sst_f": 76.4,
+    "chl": 1.651,
+    "depth_ft": 7,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 0.0,
+    "tags": [],
+    "near_structure": null,
+    "near_structure_nm": null,
+    "spawn_score": 0.0,
+    "species": "graysnapper",
+    "species_label": "Gray snapper",
+    "mode": "bottom",
+    "spawning": false,
+    "also": [
+     {
+      "species": "yellowtail",
+      "label": "Yellowtail snapper",
+      "score": 0.79
+     },
+     {
+      "species": "kingfish",
+      "label": "King mackerel",
+      "score": 0.78
+     }
+    ],
+    "dist_home_nm": 76.4,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.1,
+     24.44
+    ]
+   },
+   "properties": {
+    "lat": 24.44,
+    "lon": -82.1,
+    "fish_score": 0.501,
+    "front": 0.633,
+    "structure": 0.47,
+    "sst_f": 77.6,
+    "chl": 0.535,
+    "depth_ft": 148,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 0.0,
+    "tags": [],
+    "near_structure": null,
+    "near_structure_nm": null,
+    "spawn_score": 0.0,
+    "species": "sailfish",
+    "species_label": "Sailfish",
+    "mode": "troll",
+    "spawning": false,
+    "also": [
+     {
+      "species": "kingfish",
+      "label": "King mackerel",
+      "score": 1.0
+     },
+     {
+      "species": "grouper",
+      "label": "Black / gag grouper",
+      "score": 1.0
+     }
+    ],
+    "dist_home_nm": 85.2,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.92,
+     24.42
+    ]
+   },
+   "properties": {
+    "lat": 24.42,
+    "lon": -81.92,
+    "fish_score": 0.501,
+    "front": 0.556,
+    "structure": 0.647,
+    "sst_f": 78.5,
+    "chl": 0.501,
+    "depth_ft": 269,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 0.015,
+    "tags": [],
+    "near_structure": null,
+    "near_structure_nm": null,
+    "spawn_score": 0.0,
+    "species": "wahoo",
+    "species_label": "Wahoo",
+    "mode": "troll",
+    "spawning": false,
+    "also": [
+     {
+      "species": "grouper",
+      "label": "Black / gag grouper",
+      "score": 1.0
+     },
+     {
+      "species": "blackfin",
+      "label": "Blackfin tuna",
+      "score": 0.83
+     }
+    ],
+    "dist_home_nm": 76.5,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.76,
+     24.74
+    ]
+   },
+   "properties": {
+    "lat": 24.74,
+    "lon": -80.76,
+    "fish_score": 0.497,
+    "front": 0.603,
+    "structure": 0.481,
+    "sst_f": 78.9,
+    "chl": 0.468,
+    "depth_ft": 131,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 0.09,
+    "tags": [],
+    "near_structure": null,
+    "near_structure_nm": null,
+    "spawn_score": 0.0,
+    "species": "sailfish",
+    "species_label": "Sailfish",
+    "mode": "troll",
+    "spawning": false,
+    "also": [
+     {
+      "species": "grouper",
+      "label": "Black / gag grouper",
+      "score": 1.0
+     },
+     {
+      "species": "mahi",
+      "label": "Mahi (dolphin)",
+      "score": 0.83
+     }
+    ],
+    "dist_home_nm": 12.9,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.8,
+     24.42
+    ]
+   },
+   "properties": {
+    "lat": 24.42,
+    "lon": -81.8,
+    "fish_score": 0.496,
+    "front": 0.665,
+    "structure": 0.532,
+    "sst_f": 79.2,
+    "chl": 0.415,
+    "depth_ft": 344,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 0.105,
+    "tags": [],
+    "near_structure": "USS Curb (reef)",
+    "near_structure_nm": 1.98,
+    "spawn_score": 0.0,
+    "species": "wahoo",
+    "species_label": "Wahoo",
+    "mode": "troll",
+    "spawning": false,
+    "also": [
+     {
+      "species": "blackfin",
+      "label": "Blackfin tuna",
+      "score": 0.83
+     },
+     {
+      "species": "grouper",
+      "label": "Black / gag grouper",
+      "score": 0.82
+     }
+    ],
+    "dist_home_nm": 70.5,
+    "flags": [],
+    "protected": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.2,
+     25.22
+    ]
+   },
+   "properties": {
+    "lat": 25.22,
+    "lon": -80.2,
+    "fish_score": 0.491,
+    "front": 0.564,
+    "structure": 0.515,
+    "sst_f": 78.8,
+    "chl": 0.499,
+    "depth_ft": 105,
+    "cur_kt": null,
+    "convergence": null,
+    "weed": 0.161,
+    "tags": [],
+    "near_structure": null,
+    "near_structure_nm": null,
+    "spawn_score": 0.0,
+    "species": "grouper",
+    "species_label": "Black / gag grouper",
+    "mode": "bottom",
+    "spawning": false,
+    "also": [
+     {
+      "species": "mutton",
+      "label": "Mutton snapper",
+      "score": 0.83
+     },
+     {
+      "species": "yellowtail",
+      "label": "Yellowtail snapper",
+      "score": 0.83
+     }
+    ],
+    "dist_home_nm": 29.5,
     "flags": [],
     "protected": false
    }
